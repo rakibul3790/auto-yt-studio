@@ -212,5 +212,11 @@
       ],
       "say": "So step outside tomorrow morning, and remember..."
     }
-  ]
+  ],
+  "result": {
+    "uploaded_at": "2026-12-05T19:25:48Z",
+    "publish_at": "2026-12-05T22:40:00Z",
+    "short_id": "dDCdLEdMXwA",
+    "short_url": "https://youtube.com/shorts/dDCdLEdMXwA"
+  }
 }
