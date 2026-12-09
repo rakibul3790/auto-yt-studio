@@ -1,0 +1,292 @@
+{
+  "title": "One Bee Makes Just a Drop of Honey in Its Whole Life",
+  "format": "short",
+  "style": "pro",
+  "description": "A honeybee makes only about a twelfth of a teaspoon of honey in its whole life. A one-pound jar takes millions of flower visits and a flight of more than twice around the Earth.",
+  "tags": [
+    "honeybee",
+    "bee facts",
+    "honey",
+    "honey facts",
+    "insect facts",
+    "animal facts",
+    "nature facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "bees",
+    "facts"
+  ],
+  "thumbnail_text": "1 bee = 1 drop",
+  "music_mood": "quirky",
+  "scenes": [
+    {
+      "on_screen": "1/12 teaspoon",
+      "visual": "honeybee on flower",
+      "subject": "bee",
+      "text": "In its whole life, one honeybee makes just a twelfth of a teaspoon of honey.",
+      "highlight": [
+        "a twelfth of a teaspoon"
+      ],
+      "say": "[amazed] In its whole life, one honeybee makes just a TWELFTH of a teaspoon of honey.",
+      "look": "excited",
+      "beats": [
+        {
+          "shot": "clip",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          },
+          "at_word": 0,
+          "query": "honeybee on flower",
+          "subject": "bee"
+        }
+      ]
+    },
+    {
+      "on_screen": "One drop",
+      "visual": "honey drip",
+      "subject": "honey",
+      "text": "That's about a single drop.",
+      "highlight": [
+        "a single drop"
+      ],
+      "say": "[softly] That's about a single drop.",
+      "look": "whisper",
+      "beats": [
+        {
+          "shot": "clip",
+          "at_word": 0,
+          "query": "honey drip close up",
+          "subject": "honey",
+          "camera": "push_in",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "on_screen": "6 weeks",
+      "visual": "worker bee",
+      "subject": "bee",
+      "text": "A summer worker bee lives only about six weeks.",
+      "highlight": [
+        "about six weeks"
+      ],
+      "say": "[curious] A summer worker bee lives only about six weeks.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "worker bee honeycomb",
+          "subject": "bee",
+          "camera": "push_in",
+          "transition": "cut"
+        },
+        {
+          "shot": "number",
+          "bg": "prev",
+          "number": {
+            "from": 0,
+            "to": 6,
+            "suffix": " WEEKS",
+            "label": "HER WHOLE LIFE",
+            "keys": [
+              [
+                6,
+                0,
+                "start"
+              ],
+              [
+                8,
+                6,
+                "end"
+              ]
+            ]
+          },
+          "sfx": [
+            "tick"
+          ],
+          "query": "worker bee honeycomb",
+          "at_word": 6,
+          "subject": "bee",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "on_screen": "Flower to flower",
+      "visual": "bee flying flowers",
+      "subject": "bee",
+      "text": "And she spends most of it flying from flower to flower.",
+      "highlight": [
+        "flower to flower"
+      ],
+      "say": "And she spends most of it flying from flower to flower."
+    },
+    {
+      "on_screen": "2 million flowers",
+      "visual": "field of flowers bees",
+      "subject": "flowers",
+      "text": "To fill one jar of honey, bees visit about two million flowers.",
+      "highlight": [
+        "two million flowers"
+      ],
+      "say": "[excited] To fill one jar of honey, bees visit about TWO MILLION flowers.",
+      "look": "excited"
+    },
+    {
+      "on_screen": "90,000 km",
+      "visual": "bees flying sky",
+      "subject": "bee",
+      "text": "And they fly about ninety thousand kilometers to do it.",
+      "highlight": [
+        "ninety thousand"
+      ],
+      "say": "And they fly about ninety thousand kilometers to do it.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "bees flying slow motion",
+          "subject": "bee",
+          "camera": "pan_left",
+          "transition": "cut"
+        },
+        {
+          "shot": "number",
+          "bg": "prev",
+          "number": {
+            "from": 0,
+            "to": 90000,
+            "suffix": " KM",
+            "label": "FLOWN",
+            "keys": [
+              [
+                4,
+                0,
+                "start"
+              ],
+              [
+                6,
+                90000,
+                "end"
+              ]
+            ]
+          },
+          "sfx": [
+            "tick"
+          ],
+          "query": "bees flying slow motion",
+          "at_word": 4,
+          "subject": "bee",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "on_screen": "Twice around Earth",
+      "visual": "planet earth from space",
+      "subject": "earth",
+      "text": "That's more than twice around the whole Earth.",
+      "highlight": [
+        "twice around"
+      ],
+      "say": "[amazed] That's more than twice around the whole Earth.",
+      "beats": [
+        {
+          "shot": "clip",
+          "at_word": 0,
+          "query": "bee meadow",
+          "subject": "bee",
+          "camera": "push_in",
+          "transition": "cut"
+        },
+        {
+          "shot": "card",
+          "at_word": 3,
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "planet earth from space",
+            "subject": "earth",
+            "y": 0.24,
+            "width": 0.6,
+            "caption": "x2"
+          },
+          "subject": "earth",
+          "query": "planet earth from space",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "on_screen": "Hundreds of bees",
+      "visual": "beehive bees",
+      "subject": "bees",
+      "text": "And here's the twist. One jar is the life's work of hundreds of bees.",
+      "highlight": [
+        "hundreds of bees"
+      ],
+      "say": "[curious] And here's the twist. One jar is the life's work of HUNDREDS of bees.",
+      "beats": [
+        {
+          "shot": "clip",
+          "at_word": 0,
+          "query": "beehive bees",
+          "subject": "bees",
+          "camera": "push_in",
+          "transition": "cut"
+        },
+        {
+          "shot": "text",
+          "text": "HUNDREDS OF BEES",
+          "at_word": 11,
+          "bg": "prev",
+          "query": "beehive bees",
+          "subject": "bees",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "on_screen": "12 bees a spoon",
+      "visual": "spoon of honey",
+      "subject": "honey",
+      "text": "So every spoonful you eat took twelve bees their whole lives, and...",
+      "highlight": [
+        "twelve bees"
+      ],
+      "say": "[warmly] So every spoonful you eat took twelve bees their whole lives, and...",
+      "beats": [
+        {
+          "shot": "clip",
+          "at_word": 0,
+          "query": "spoon of honey",
+          "subject": "honey",
+          "camera": "pan_right",
+          "transition": "cut"
+        },
+        {
+          "shot": "card",
+          "at_word": 6,
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "honeybee close up",
+            "subject": "bee",
+            "y": 0.24,
+            "width": 0.6
+          },
+          "subject": "bee",
+          "query": "honeybee close up",
+          "transition": "cut"
+        }
+      ]
+    }
+  ]
+}
