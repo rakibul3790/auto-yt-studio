@@ -1,0 +1,286 @@
+{
+  "title": "This Salamander Can Regrow Parts of Its Brain",
+  "format": "short",
+  "style": "pro",
+  "description": "The axolotl can regrow lost legs, its spinal cord, its jaw and even parts of its heart and brain. It keeps its baby gills for life, but in the wild it is almost gone.",
+  "tags": [
+    "axolotl",
+    "regeneration",
+    "salamander",
+    "animal facts",
+    "amphibians",
+    "nature facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "axolotl",
+    "facts"
+  ],
+  "thumbnail_text": "It regrows its brain",
+  "music_mood": "quirky",
+  "scenes": [
+    {
+      "on_screen": "Regrows its brain",
+      "visual": "axolotl swimming",
+      "subject": "axolotl",
+      "text": "This little salamander can regrow parts of its own brain.",
+      "highlight": [
+        "its own brain"
+      ],
+      "say": "[amazed] This little salamander can regrow parts of its own brain.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "axolotl swimming",
+          "subject": "axolotl",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Axolotl",
+      "visual": "axolotl aquarium",
+      "subject": "axolotl",
+      "text": "It's called the axolotl.",
+      "highlight": [
+        "axolotl"
+      ],
+      "say": "It's called the axolotl.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "axolotl aquarium",
+          "subject": "axolotl",
+          "transition": "cut",
+          "camera": "push_in",
+          "tag": {
+            "title": "Axolotl",
+            "sub": "A salamander from lakes near Mexico City"
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "New leg",
+      "visual": "axolotl",
+      "subject": "axolotl",
+      "text": "Lose a leg, and it grows a brand new one.",
+      "highlight": [
+        "brand new one"
+      ],
+      "say": "[curious] Lose a leg, and it grows a brand new one.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "axolotl close up",
+          "subject": "axolotl",
+          "transition": "cut",
+          "camera": "pan_right"
+        },
+        {
+          "at_word": 5,
+          "shot": "text",
+          "query": "axolotl close up water",
+          "subject": "axolotl",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "A BRAND NEW LEG"
+        }
+      ]
+    },
+    {
+      "on_screen": "No scar",
+      "visual": "axolotl underwater",
+      "subject": "axolotl",
+      "text": "Bones, muscles and nerves, rebuilt with no scar.",
+      "highlight": [
+        "no scar"
+      ],
+      "say": "Bones, muscles and nerves, rebuilt with no scar.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "axolotl underwater",
+          "subject": "axolotl",
+          "transition": "cut",
+          "camera": "drift"
+        },
+        {
+          "at_word": 4,
+          "shot": "card",
+          "query": "pink axolotl",
+          "subject": "axolotl",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "pink axolotl",
+            "subject": "axolotl",
+            "caption": "No scar",
+            "y": 0.26,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Even its heart",
+      "visual": "axolotl tank",
+      "subject": "axolotl",
+      "text": "It can repair its spinal cord, its jaw, even parts of its heart.",
+      "highlight": [
+        "parts of its heart"
+      ],
+      "say": "[impressed] It can repair its spinal cord, its jaw, even parts of its heart.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "axolotl in tank",
+          "subject": "axolotl",
+          "transition": "cut",
+          "camera": "push_in"
+        },
+        {
+          "at_word": 8,
+          "shot": "card",
+          "query": "heart model",
+          "subject": "heart",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "anatomical heart model",
+            "subject": "heart",
+            "y": 0.3,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Never grows up",
+      "visual": "axolotl smiling",
+      "subject": "axolotl",
+      "text": "And it never really grows up.",
+      "highlight": [
+        "never really grows up"
+      ],
+      "say": "[chuckles] And it never really grows up.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "axolotl smiling",
+          "subject": "axolotl",
+          "transition": "slide_up",
+          "camera": "pull_out"
+        }
+      ]
+    },
+    {
+      "on_screen": "Baby gills for life",
+      "visual": "axolotl gills",
+      "subject": "axolotl",
+      "text": "It keeps its baby gills its whole life.",
+      "highlight": [
+        "baby gills"
+      ],
+      "say": "It keeps its baby gills its whole life.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "axolotl gills",
+          "subject": "axolotl",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "The sad part",
+      "visual": "lake canal",
+      "subject": "lake",
+      "text": "But here's the sad part.",
+      "highlight": [
+        "sad part"
+      ],
+      "say": "[sighs] But here's the sad part.",
+      "look": "sad",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "lake canal boats",
+          "subject": "lake",
+          "transition": "fade",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Almost gone",
+      "visual": "lake water",
+      "subject": "lake",
+      "text": "In the wild, it's almost gone.",
+      "highlight": [
+        "almost gone"
+      ],
+      "say": "In the wild, it's almost gone.",
+      "look": "sad",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "murky lake water",
+          "subject": "lake",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 3,
+          "shot": "text",
+          "query": "murky lake water plants",
+          "subject": "lake",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "CRITICALLY ENDANGERED"
+        }
+      ]
+    },
+    {
+      "on_screen": "Unlike us...",
+      "visual": "scientist microscope",
+      "subject": "scientist",
+      "text": "Scientists study it because, unlike us...",
+      "highlight": [
+        "unlike us"
+      ],
+      "say": "[thoughtful] Scientists study it because, unlike us...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "scientist laboratory microscope",
+          "subject": "scientist",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    }
+  ]
+}

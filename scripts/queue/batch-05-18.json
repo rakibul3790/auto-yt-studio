@@ -1,0 +1,302 @@
+{
+  "title": "This Forest Is Actually One Giant Living Thing",
+  "format": "short",
+  "style": "pro",
+  "description": "Pando, a grove of about 47,000 aspen trunks in Utah, is one living thing sharing one root system. It weighs around 6,000 tonnes, more than forty blue whales.",
+  "tags": [
+    "pando",
+    "aspen tree",
+    "trees",
+    "nature facts",
+    "plants",
+    "forest",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "nature",
+    "facts"
+  ],
+  "thumbnail_text": "1 forest = 1 tree",
+  "music_mood": "calm",
+  "scenes": [
+    {
+      "on_screen": "One living thing",
+      "visual": "aspen forest",
+      "subject": "forest",
+      "text": "This whole forest is actually one single living thing.",
+      "highlight": [
+        "one single"
+      ],
+      "say": "[mischievously] This whole forest is actually one single living thing.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "aspen forest",
+          "subject": "forest",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Pando",
+      "visual": "aspen trees",
+      "subject": "trees",
+      "text": "It's a grove of aspen trees in Utah, called Pando.",
+      "highlight": [
+        "aspen trees"
+      ],
+      "say": "It's a grove of aspen trees in Utah, called Pando.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "aspen trees autumn",
+          "subject": "trees",
+          "transition": "cut",
+          "camera": "pan_right",
+          "tag": {
+            "title": "Pando",
+            "sub": "A quaking aspen grove in Utah"
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "47,000 trunks",
+      "visual": "aspen trunks",
+      "subject": "trees",
+      "text": "It has about forty seven thousand trunks.",
+      "highlight": [
+        "forty seven thousand"
+      ],
+      "say": "It has about forty seven thousand trunks.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 47000,
+            "suffix": "",
+            "label": "TRUNKS",
+            "keys": [
+              [
+                2,
+                0,
+                "start"
+              ],
+              [
+                5,
+                47000,
+                "end"
+              ]
+            ]
+          },
+          "query": "white aspen trunks",
+          "subject": "trees",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "One root system",
+      "visual": "tree roots",
+      "subject": "roots",
+      "text": "But underground, they all share one root system.",
+      "highlight": [
+        "one root system"
+      ],
+      "say": "[whispers] But underground, they all share one root system.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "tree roots soil",
+          "subject": "roots",
+          "transition": "zoom",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Same DNA",
+      "visual": "aspen leaves",
+      "subject": "leaves",
+      "text": "Every trunk is a clone, with the exact same DNA.",
+      "highlight": [
+        "exact same dna"
+      ],
+      "say": "[amazed] Every trunk is a clone, with the exact same DNA.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "aspen leaves",
+          "subject": "leaves",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        },
+        {
+          "at_word": 7,
+          "shot": "text",
+          "query": "golden aspen leaves",
+          "subject": "leaves",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "SAME DNA"
+        }
+      ]
+    },
+    {
+      "on_screen": "6,000 tonnes",
+      "visual": "forest aerial",
+      "subject": "forest",
+      "text": "Together they weigh around six thousand tonnes.",
+      "highlight": [
+        "six thousand tonnes"
+      ],
+      "say": "Together they weigh around six thousand tonnes.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "forest aerial view",
+          "subject": "forest",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    },
+    {
+      "on_screen": "40 blue whales",
+      "visual": "aspen grove",
+      "subject": "forest",
+      "text": "That's heavier than forty blue whales.",
+      "highlight": [
+        "forty blue whales"
+      ],
+      "say": "[impressed] That's heavier than forty blue whales.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "aspen grove mountain",
+          "subject": "forest",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 3,
+          "shot": "card",
+          "query": "blue whale",
+          "subject": "whale",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "blue whale",
+            "subject": "whale",
+            "caption": "x40",
+            "y": 0.28,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Thousands of years",
+      "visual": "old forest",
+      "subject": "forest",
+      "text": "It may be thousands of years old.",
+      "highlight": [
+        "thousands of years"
+      ],
+      "say": "It may be thousands of years old.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "old forest sunlight",
+          "subject": "forest",
+          "transition": "slide_up",
+          "camera": "tilt_up"
+        }
+      ]
+    },
+    {
+      "on_screen": "Deer eat the shoots",
+      "visual": "deer",
+      "subject": "deer",
+      "text": "But it's in trouble, because deer eat the young shoots before they can grow.",
+      "highlight": [
+        "young shoots"
+      ],
+      "say": "[sighs] But it's in trouble, because deer eat the young shoots before they can grow.",
+      "look": "sad",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "aspen forest fog",
+          "subject": "forest",
+          "transition": "fade",
+          "camera": "drift"
+        },
+        {
+          "at_word": 5,
+          "shot": "card",
+          "query": "deer eating",
+          "subject": "deer",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "deer eating forest",
+            "subject": "deer",
+            "y": 0.3,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Remember...",
+      "visual": "forest path",
+      "subject": "forest",
+      "text": "So when you walk through it, remember...",
+      "highlight": [
+        "walk through it"
+      ],
+      "say": "[warmly] So when you walk through it, remember...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "forest path walking",
+          "subject": "forest",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    }
+  ]
+}

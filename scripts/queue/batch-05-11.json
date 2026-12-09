@@ -1,0 +1,310 @@
+{
+  "title": "The Great Pyramid Was the Tallest Building for 3,800 Years",
+  "format": "short",
+  "style": "pro",
+  "description": "The Great Pyramid of Giza was the tallest human-made structure for about 3,800 years, until a cathedral spire in England beat it. When it was built, mammoths were still alive.",
+  "tags": [
+    "great pyramid",
+    "pyramids of giza",
+    "ancient egypt",
+    "history facts",
+    "ancient history",
+    "egypt",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "history",
+    "facts"
+  ],
+  "thumbnail_text": "Tallest for 3,800 years",
+  "music_mood": "epic",
+  "scenes": [
+    {
+      "on_screen": "Tallest for ages",
+      "visual": "great pyramid",
+      "subject": "pyramid",
+      "text": "Nothing humans built was taller than this for thousands of years.",
+      "highlight": [
+        "thousands of years"
+      ],
+      "say": "[mischievously] Nothing humans built was taller than this for thousands of years.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "great pyramid giza",
+          "subject": "pyramid",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        },
+        {
+          "at_word": 7,
+          "shot": "clip",
+          "query": "pyramid desert sunset",
+          "subject": "pyramid",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Great Pyramid",
+      "visual": "giza pyramids aerial",
+      "subject": "pyramid",
+      "text": "The Great Pyramid of Giza.",
+      "highlight": [
+        "great pyramid"
+      ],
+      "say": "The Great Pyramid of Giza.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "giza pyramids aerial",
+          "subject": "pyramid",
+          "transition": "cut",
+          "camera": "pan_right",
+          "tag": {
+            "title": "Great Pyramid",
+            "sub": "Giza, Egypt"
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "146 m",
+      "visual": "pyramid",
+      "subject": "pyramid",
+      "text": "It stood about one hundred and forty six meters tall.",
+      "highlight": [
+        "forty six meters"
+      ],
+      "say": "It stood about one hundred and forty six meters tall.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 146,
+            "suffix": " M",
+            "label": "ORIGINAL HEIGHT",
+            "keys": [
+              [
+                2,
+                0,
+                "start"
+              ],
+              [
+                7,
+                146,
+                "end"
+              ]
+            ]
+          },
+          "query": "pyramid stone wall",
+          "subject": "pyramid",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "3,800 years",
+      "visual": "ancient egypt",
+      "subject": "pyramid",
+      "text": "And it held the record for about three thousand eight hundred years.",
+      "highlight": [
+        "eight hundred years"
+      ],
+      "say": "[amazed] And it held the record for about three thousand eight hundred years.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "ancient egypt pyramids",
+          "subject": "pyramid",
+          "transition": "cut",
+          "camera": "pull_out"
+        },
+        {
+          "at_word": 7,
+          "shot": "text",
+          "query": "pyramids under stars",
+          "subject": "pyramid",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "3,800 YEARS"
+        }
+      ]
+    },
+    {
+      "on_screen": "Beaten by a spire",
+      "visual": "gothic cathedral",
+      "subject": "cathedral",
+      "text": "It was finally beaten by a cathedral spire in England.",
+      "highlight": [
+        "cathedral spire"
+      ],
+      "say": "It was finally beaten by a cathedral spire in England.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "gothic cathedral spire",
+          "subject": "cathedral",
+          "transition": "slide_up",
+          "camera": "tilt_up"
+        }
+      ]
+    },
+    {
+      "on_screen": "2 million blocks",
+      "visual": "pyramid stones",
+      "subject": "pyramid",
+      "text": "It's made of over two million stone blocks.",
+      "highlight": [
+        "two million"
+      ],
+      "say": "It's made of over two million stone blocks.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "pyramid stones close up",
+          "subject": "pyramid",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Heavier than a car",
+      "visual": "pyramid blocks",
+      "subject": "pyramid",
+      "text": "Many weigh more than a car.",
+      "highlight": [
+        "more than a car"
+      ],
+      "say": "[impressed] Many weigh more than a car.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "huge stone blocks",
+          "subject": "stone",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 4,
+          "shot": "card",
+          "query": "small car",
+          "subject": "car",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "small car street",
+            "subject": "car",
+            "caption": "Lighter!",
+            "y": 0.3,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "The strange part",
+      "visual": "pyramid night",
+      "subject": "pyramid",
+      "text": "And here's the strange part.",
+      "highlight": [
+        "strange part"
+      ],
+      "say": "[whispers] And here's the strange part.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "pyramid at night",
+          "subject": "pyramid",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Mammoths still alive",
+      "visual": "woolly mammoth",
+      "subject": "mammoth",
+      "text": "When it was built, mammoths were still alive.",
+      "highlight": [
+        "still alive"
+      ],
+      "say": "[gasps] When it was built, mammoths were still alive.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "woolly mammoth",
+          "subject": "mammoth",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        },
+        {
+          "at_word": 4,
+          "shot": "card",
+          "query": "mammoth skeleton",
+          "subject": "mammoth",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "mammoth skeleton museum",
+            "subject": "mammoth",
+            "y": 0.3,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "For most of history",
+      "visual": "desert pyramid",
+      "subject": "pyramid",
+      "text": "Which means, for most of history...",
+      "highlight": [
+        "most of history"
+      ],
+      "say": "[thoughtful] Which means, for most of history...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "pyramid desert wide",
+          "subject": "pyramid",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "title": "The Hundred Years' War Lasted 116 Years",
+  "format": "short",
+  "style": "pro",
+  "description": "The Hundred Years' War between England and France lasted 116 years, from 1337 to 1453. Five kings on each side came and went, and a seventeen-year-old Joan of Arc helped turn it around.",
+  "tags": [
+    "hundred years war",
+    "medieval history",
+    "history facts",
+    "joan of arc",
+    "england",
+    "france",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "history",
+    "facts"
+  ],
+  "thumbnail_text": "100 years? No. 116",
+  "music_mood": "epic",
+  "scenes": [
+    {
+      "on_screen": "Not 100 years",
+      "visual": "medieval knights",
+      "subject": "knights",
+      "text": "The Hundred Years' War didn't last a hundred years.",
+      "highlight": [
+        "didn't last"
+      ],
+      "say": "[mischievously] The Hundred Years' War didn't last a hundred years.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "medieval knights battle",
+          "subject": "knights",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "116 years",
+      "visual": "knights",
+      "subject": "knights",
+      "text": "It lasted one hundred and sixteen.",
+      "highlight": [
+        "and sixteen"
+      ],
+      "say": "[chuckles] It lasted one hundred and sixteen.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 116,
+            "suffix": " YEARS",
+            "label": "THE REAL LENGTH",
+            "keys": [
+              [
+                1,
+                0,
+                "start"
+              ],
+              [
+                5,
+                116,
+                "end"
+              ]
+            ]
+          },
+          "query": "knights armor",
+          "subject": "knights",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "prev"
+        }
+      ]
+    },
+    {
+      "on_screen": "1337 to 1453",
+      "visual": "medieval castle",
+      "subject": "castle",
+      "text": "From thirteen thirty seven to fourteen fifty three.",
+      "highlight": [
+        "fourteen fifty three"
+      ],
+      "say": "From thirteen thirty seven to fourteen fifty three.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "medieval castle",
+          "subject": "castle",
+          "transition": "cut",
+          "camera": "pan_right"
+        },
+        {
+          "at_word": 5,
+          "shot": "text",
+          "query": "castle walls",
+          "subject": "castle",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "1337 TO 1453"
+        }
+      ]
+    },
+    {
+      "on_screen": "England vs France",
+      "visual": "medieval flags",
+      "subject": "flags",
+      "text": "It was England against France, fighting over the French crown.",
+      "highlight": [
+        "the french crown"
+      ],
+      "say": "[curious] It was England against France, fighting over the French crown.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "medieval flags",
+          "subject": "flags",
+          "transition": "cut",
+          "camera": "push_in"
+        },
+        {
+          "at_word": 7,
+          "shot": "card",
+          "query": "golden crown",
+          "subject": "crown",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "golden crown",
+            "subject": "crown",
+            "caption": "The prize",
+            "y": 0.28,
+            "width": 0.56
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "5 kings each",
+      "visual": "throne",
+      "subject": "throne",
+      "text": "Five English kings and five French kings came and went.",
+      "highlight": [
+        "five french kings"
+      ],
+      "say": "[amazed] Five English kings and five French kings came and went.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "compare",
+          "compare": {
+            "style": "stack",
+            "left": {
+              "label": "ENGLAND",
+              "value": 5,
+              "from_word": 0,
+              "land_word": 2
+            },
+            "right": {
+              "label": "FRANCE",
+              "value": 5,
+              "from_word": 4,
+              "land_word": 6
+            },
+            "unit": "kings"
+          },
+          "query": "royal throne",
+          "subject": "throne",
+          "transition": "cut",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Not nonstop",
+      "visual": "medieval village",
+      "subject": "village",
+      "text": "But it wasn't nonstop fighting.",
+      "highlight": [
+        "nonstop fighting"
+      ],
+      "say": "[whispers] But it wasn't nonstop fighting.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "medieval village",
+          "subject": "village",
+          "transition": "slide_up",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Truces and plague",
+      "visual": "medieval town",
+      "subject": "town",
+      "text": "There were long truces, and even breaks for the plague.",
+      "highlight": [
+        "long truces"
+      ],
+      "say": "[sighs] There were long truces, and even breaks for the plague.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "medieval town street",
+          "subject": "town",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 6,
+          "shot": "card",
+          "query": "old manuscript",
+          "subject": "manuscript",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "print",
+            "query": "old manuscript",
+            "subject": "manuscript",
+            "y": 0.3,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "A teenage girl",
+      "visual": "woman armor",
+      "subject": "woman",
+      "text": "And a teenage girl helped turn it around.",
+      "highlight": [
+        "teenage girl"
+      ],
+      "say": "[impressed] And a teenage girl helped turn it around.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "woman in medieval armor",
+          "subject": "woman",
+          "transition": "flash",
+          "camera": "push_in",
+          "sfx": [
+            "impact"
+          ]
+        }
+      ]
+    },
+    {
+      "on_screen": "Joan, age 17",
+      "visual": "joan of arc statue",
+      "subject": "statue",
+      "text": "Her name was Joan of Arc, and she was just seventeen.",
+      "highlight": [
+        "just seventeen"
+      ],
+      "say": "Her name was Joan of Arc, and she was just seventeen.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "joan of arc statue",
+          "subject": "statue",
+          "transition": "cut",
+          "camera": "tilt_up"
+        }
+      ]
+    },
+    {
+      "on_screen": "A little off",
+      "visual": "medieval battle",
+      "subject": "knights",
+      "text": "So yes, the name is a little off, because...",
+      "highlight": [
+        "a little off"
+      ],
+      "say": "So yes, the name is a little off, because...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "medieval battle field",
+          "subject": "knights",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    }
+  ]
+}

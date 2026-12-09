@@ -1,0 +1,298 @@
+{
+  "title": "Why Goats Have Rectangle-Shaped Pupils",
+  "format": "short",
+  "style": "pro",
+  "description": "Goats have sideways rectangle pupils that let them see almost all the way around. When they lower their heads to eat, their eyes roll to keep the pupils level with the ground.",
+  "tags": [
+    "goat facts",
+    "goats",
+    "animal eyes",
+    "animal facts",
+    "farm animals",
+    "nature facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "goats",
+    "facts"
+  ],
+  "thumbnail_text": "Rectangle eyes?!",
+  "music_mood": "quirky",
+  "scenes": [
+    {
+      "on_screen": "Something's wrong",
+      "visual": "goat standing",
+      "subject": "goat",
+      "text": "Look closely at a goat's eyes, and something's wrong.",
+      "highlight": [
+        "something's wrong"
+      ],
+      "say": "[mischievously] Look closely at a goat's eyes, and something's wrong.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "goat standing field",
+          "subject": "goat",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Rectangle pupils",
+      "visual": "goat face",
+      "subject": "goat",
+      "text": "Its pupils are rectangles.",
+      "highlight": [
+        "rectangles"
+      ],
+      "say": "[curious] Its pupils are rectangles.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "goat face close",
+          "subject": "goat",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Like a letterbox",
+      "visual": "goat eye",
+      "subject": "goat",
+      "text": "Sideways, like a little letterbox.",
+      "highlight": [
+        "little letterbox"
+      ],
+      "say": "[chuckles] Sideways, like a little letterbox.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "card",
+          "query": "goat head portrait",
+          "subject": "goat",
+          "transition": "cut",
+          "bg": "new",
+          "card": {
+            "style": "letterbox",
+            "query": "goat eye close up",
+            "subject": "eye",
+            "y": 0.32,
+            "width": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Almost all around",
+      "visual": "goat field",
+      "subject": "goat",
+      "text": "They can see almost all the way around without moving their head.",
+      "highlight": [
+        "all the way around"
+      ],
+      "say": "They can see almost all the way around without moving their head.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "goat grazing hillside",
+          "subject": "goat",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 8,
+          "shot": "clip",
+          "query": "goats in meadow",
+          "subject": "goat",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    },
+    {
+      "on_screen": "320 degrees",
+      "visual": "goat",
+      "subject": "goat",
+      "text": "About three hundred and twenty degrees.",
+      "highlight": [
+        "twenty degrees"
+      ],
+      "say": "[amazed] About three hundred and twenty degrees.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 320,
+            "suffix": "°",
+            "label": "FIELD OF VIEW",
+            "dial": true,
+            "keys": [
+              [
+                0,
+                0,
+                "start"
+              ],
+              [
+                4,
+                320,
+                "end"
+              ]
+            ]
+          },
+          "query": "goat on rocks",
+          "subject": "goat",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Spot the wolf",
+      "visual": "wolf",
+      "subject": "wolf",
+      "text": "That helps them spot a wolf sneaking up.",
+      "highlight": [
+        "sneaking up"
+      ],
+      "say": "[worried] That helps them spot a wolf sneaking up.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "goat on mountain",
+          "subject": "goat",
+          "transition": "slide_up",
+          "camera": "push_in"
+        },
+        {
+          "at_word": 5,
+          "shot": "card",
+          "query": "wolf",
+          "subject": "wolf",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "wolf walking forest",
+            "subject": "wolf",
+            "y": 0.3,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "The clever part",
+      "visual": "goat",
+      "subject": "goat",
+      "text": "But here's the clever part.",
+      "highlight": [
+        "clever part"
+      ],
+      "say": "[whispers] But here's the clever part.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "goat resting",
+          "subject": "goat",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Head down to eat",
+      "visual": "goat grazing",
+      "subject": "goat",
+      "text": "When a goat lowers its head to eat...",
+      "highlight": [
+        "lowers its head"
+      ],
+      "say": "When a goat lowers its head to eat...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "goat grazing grass",
+          "subject": "goat",
+          "transition": "cut",
+          "camera": "tilt_down"
+        }
+      ]
+    },
+    {
+      "on_screen": "Eyes stay level",
+      "visual": "goat eating",
+      "subject": "goat",
+      "text": "its eyes roll in their sockets to keep the pupils flat with the ground.",
+      "highlight": [
+        "eyes roll"
+      ],
+      "say": "[amazed] its eyes roll in their sockets to keep the pupils flat with the ground.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "goat eating grass close",
+          "subject": "goat",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        },
+        {
+          "at_word": 6,
+          "shot": "text",
+          "query": "goat eating hay",
+          "subject": "goat",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "ALWAYS LEVEL"
+        }
+      ]
+    },
+    {
+      "on_screen": "Meet a goat",
+      "visual": "goat farm",
+      "subject": "goat",
+      "text": "So next time you meet a goat...",
+      "highlight": [
+        "meet a goat"
+      ],
+      "say": "So next time you meet a goat...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "goat farm",
+          "subject": "goat",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    }
+  ]
+}

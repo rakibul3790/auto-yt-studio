@@ -1,0 +1,293 @@
+{
+  "title": "Cats Can't Taste Sweet Things at All",
+  "format": "short",
+  "style": "pro",
+  "description": "Cats can't taste sweetness. They are missing a working gene for the sweet taste sensor, and so are lions and tigers.",
+  "tags": [
+    "cat facts",
+    "cats",
+    "pets",
+    "animal facts",
+    "taste",
+    "science facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "cats",
+    "facts"
+  ],
+  "thumbnail_text": "No sweet for cats",
+  "music_mood": "quirky",
+  "scenes": [
+    {
+      "on_screen": "Never tasted sweet",
+      "visual": "cat sitting",
+      "subject": "cat",
+      "text": "Your cat has never tasted anything sweet.",
+      "highlight": [
+        "anything sweet"
+      ],
+      "say": "[mischievously] Your cat has never tasted anything sweet.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cat sitting looking",
+          "subject": "cat",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Not once",
+      "visual": "cat looking camera",
+      "subject": "cat",
+      "text": "Not once in its whole life.",
+      "highlight": [
+        "not once"
+      ],
+      "say": "Not once in its whole life.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cat looking at camera",
+          "subject": "cat",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Missing gene",
+      "visual": "cat close",
+      "subject": "cat",
+      "text": "Cats are missing a working gene for the sweet taste sensor.",
+      "highlight": [
+        "working gene"
+      ],
+      "say": "[curious] Cats are missing a working gene for the sweet taste sensor.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cat lying on sofa",
+          "subject": "cat",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 5,
+          "shot": "card",
+          "query": "dna strand",
+          "subject": "dna",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "print",
+            "query": "dna double helix",
+            "subject": "dna",
+            "y": 0.3,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Sugar = nothing",
+      "visual": "sugar cubes",
+      "subject": "sugar",
+      "text": "So sugar just tastes like nothing to them.",
+      "highlight": [
+        "like nothing"
+      ],
+      "say": "So sugar just tastes like nothing to them.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sugar cubes",
+          "subject": "sugar",
+          "transition": "cut",
+          "camera": "push_in"
+        },
+        {
+          "at_word": 4,
+          "shot": "text",
+          "query": "sugar cubes white",
+          "subject": "sugar",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "TASTES LIKE NOTHING"
+        }
+      ]
+    },
+    {
+      "on_screen": "Made for meat",
+      "visual": "cat eating",
+      "subject": "cat",
+      "text": "It makes sense, because cats are made to eat meat.",
+      "highlight": [
+        "eat meat"
+      ],
+      "say": "It makes sense, because cats are made to eat meat.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cat eating food",
+          "subject": "cat",
+          "transition": "slide_up",
+          "camera": "pan_right"
+        },
+        {
+          "at_word": 3,
+          "shot": "clip",
+          "query": "cat hunting grass",
+          "subject": "cat",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Lions and tigers too",
+      "visual": "lion",
+      "subject": "lion",
+      "text": "Lions and tigers can't taste sweet either.",
+      "highlight": [
+        "can't taste sweet"
+      ],
+      "say": "[impressed] Lions and tigers can't taste sweet either.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "lion resting",
+          "subject": "lion",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 2,
+          "shot": "card",
+          "query": "tiger",
+          "subject": "tiger",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "tiger walking",
+            "subject": "tiger",
+            "caption": "Tiger too",
+            "y": 0.26,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Why beg for cake?",
+      "visual": "cat kitchen",
+      "subject": "cat",
+      "text": "So why do some cats beg for cake?",
+      "highlight": [
+        "beg for cake"
+      ],
+      "say": "[skeptical] So why do some cats beg for cake?",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cat on kitchen counter",
+          "subject": "cat",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Fat, not sugar",
+      "visual": "cat sniffing",
+      "subject": "cat",
+      "text": "They're after the fat and the smell, not the sugar.",
+      "highlight": [
+        "not the sugar"
+      ],
+      "say": "[chuckles] They're after the fat and the smell, not the sugar.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cat sniffing food",
+          "subject": "cat",
+          "transition": "cut",
+          "camera": "push_in"
+        },
+        {
+          "at_word": 3,
+          "shot": "card",
+          "query": "slice of cake",
+          "subject": "cake",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "slice of cake",
+            "subject": "cake",
+            "y": 0.3,
+            "width": 0.56
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Sweet doesn't exist",
+      "visual": "cat sleeping",
+      "subject": "cat",
+      "text": "To a cat, sweet simply doesn't exist.",
+      "highlight": [
+        "doesn't exist"
+      ],
+      "say": "To a cat, sweet simply doesn't exist.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cat sleeping on sofa",
+          "subject": "cat",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    },
+    {
+      "on_screen": "Believe it or not",
+      "visual": "cat face",
+      "subject": "cat",
+      "text": "Because, believe it or not...",
+      "highlight": [
+        "believe it or not"
+      ],
+      "say": "[softly] Because, believe it or not...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cat face portrait",
+          "subject": "cat",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    }
+  ]
+}

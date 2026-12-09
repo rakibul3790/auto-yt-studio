@@ -1,0 +1,293 @@
+{
+  "title": "Platypuses Glow Blue Under Ultraviolet Light",
+  "format": "short",
+  "style": "pro",
+  "description": "Under ultraviolet light, platypus fur glows a soft blue green, something scientists only noticed in 2020. It also lays eggs, has no stomach and hunts by sensing electricity.",
+  "tags": [
+    "platypus",
+    "platypus facts",
+    "biofluorescence",
+    "animal facts",
+    "australian animals",
+    "mammals",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "platypus",
+    "facts"
+  ],
+  "thumbnail_text": "It GLOWS",
+  "music_mood": "mysterious",
+  "scenes": [
+    {
+      "on_screen": "It glows",
+      "visual": "platypus swimming",
+      "subject": "platypus",
+      "text": "Shine an ultraviolet light on a platypus, and it glows.",
+      "highlight": [
+        "it glows"
+      ],
+      "say": "[amazed] Shine an ultraviolet light on a platypus, and it glows.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "platypus swimming",
+          "subject": "platypus",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        },
+        {
+          "at_word": 7,
+          "shot": "text",
+          "query": "platypus in water",
+          "subject": "platypus",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "IT GLOWS"
+        }
+      ]
+    },
+    {
+      "on_screen": "Hidden glow",
+      "visual": "platypus underwater",
+      "subject": "platypus",
+      "text": "A soft blue green glow, hidden in its fur.",
+      "highlight": [
+        "blue green glow"
+      ],
+      "say": "[softly] A soft blue green glow, hidden in its fur.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "platypus underwater",
+          "subject": "platypus",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Found in 2020",
+      "visual": "museum",
+      "subject": "museum",
+      "text": "Scientists found it in museum specimens in twenty twenty.",
+      "highlight": [
+        "museum specimens"
+      ],
+      "say": "Scientists found it in museum specimens in twenty twenty.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "natural history museum",
+          "subject": "museum",
+          "transition": "cut",
+          "camera": "pan_right"
+        },
+        {
+          "at_word": 4,
+          "shot": "card",
+          "query": "museum specimens",
+          "subject": "specimens",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "print",
+            "query": "museum animal specimens",
+            "subject": "specimens",
+            "y": 0.3,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Just the start",
+      "visual": "platypus river",
+      "subject": "platypus",
+      "text": "But the glow is just the start.",
+      "highlight": [
+        "just the start"
+      ],
+      "say": "[mischievously] But the glow is just the start.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "platypus river",
+          "subject": "platypus",
+          "transition": "slide_up",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Mammal with eggs",
+      "visual": "platypus",
+      "subject": "platypus",
+      "text": "It lays eggs, even though it's a mammal.",
+      "highlight": [
+        "lays eggs"
+      ],
+      "say": "It lays eggs, even though it's a mammal.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "platypus on riverbank",
+          "subject": "platypus",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 2,
+          "shot": "card",
+          "query": "eggs nest",
+          "subject": "eggs",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "small white eggs nest",
+            "subject": "eggs",
+            "caption": "Eggs!",
+            "y": 0.28,
+            "width": 0.56
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "No stomach",
+      "visual": "platypus swimming",
+      "subject": "platypus",
+      "text": "It has no stomach.",
+      "highlight": [
+        "no stomach"
+      ],
+      "say": "It has no stomach.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "platypus swimming underwater",
+          "subject": "platypus",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Senses electricity",
+      "visual": "platypus bill",
+      "subject": "platypus",
+      "text": "It finds food with its eyes closed, by sensing electricity.",
+      "highlight": [
+        "sensing electricity"
+      ],
+      "say": "[curious] It finds food with its eyes closed, by sensing electricity.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "platypus foraging river",
+          "subject": "platypus",
+          "transition": "cut",
+          "camera": "drift"
+        },
+        {
+          "at_word": 7,
+          "shot": "clip",
+          "query": "platypus bill close up",
+          "subject": "platypus",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Venom",
+      "visual": "platypus",
+      "subject": "platypus",
+      "text": "And the males have venom.",
+      "highlight": [
+        "have venom"
+      ],
+      "say": "[whispers] And the males have venom.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "platypus resting",
+          "subject": "platypus",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Pain for weeks",
+      "visual": "platypus walking",
+      "subject": "platypus",
+      "text": "In spikes on their back legs, strong enough to hurt a human for weeks.",
+      "highlight": [
+        "hurt a human"
+      ],
+      "say": "[gasps] In spikes on their back legs, strong enough to hurt a human for weeks.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "platypus walking",
+          "subject": "platypus",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        },
+        {
+          "at_word": 6,
+          "shot": "text",
+          "query": "platypus walking land",
+          "subject": "platypus",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "PAIN FOR WEEKS"
+        }
+      ]
+    },
+    {
+      "on_screen": "Even stranger...",
+      "visual": "platypus",
+      "subject": "platypus",
+      "text": "And if all that isn't strange enough...",
+      "highlight": [
+        "strange enough"
+      ],
+      "say": "[chuckles] And if all that isn't strange enough...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "platypus close up",
+          "subject": "platypus",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    }
+  ]
+}

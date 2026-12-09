@@ -1,0 +1,314 @@
+{
+  "title": "The Moon Is Drifting Away From Us Every Year",
+  "format": "short",
+  "style": "pro",
+  "description": "The Moon moves about 4 cm farther from Earth every year, about as fast as your fingernails grow. Mirrors left by astronauts let scientists measure it with lasers.",
+  "tags": [
+    "moon facts",
+    "the moon",
+    "space facts",
+    "earth and moon",
+    "astronomy",
+    "science facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "moon",
+    "facts"
+  ],
+  "thumbnail_text": "The Moon is leaving",
+  "music_mood": "mysterious",
+  "scenes": [
+    {
+      "on_screen": "Moving away",
+      "visual": "full moon",
+      "subject": "moon",
+      "text": "Every year, the Moon slips a little farther away from us.",
+      "highlight": [
+        "farther away"
+      ],
+      "say": "[curious] Every year, the Moon slips a little farther away from us.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "full moon night",
+          "subject": "moon",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": -0.38,
+            "seconds": 0.7
+          }
+        },
+        {
+          "at_word": 7,
+          "shot": "clip",
+          "query": "moon over earth horizon",
+          "subject": "moon",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "4 cm a year",
+      "visual": "moon",
+      "subject": "moon",
+      "text": "About four centimeters a year.",
+      "highlight": [
+        "four centimeters"
+      ],
+      "say": "About four centimeters a year.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 4,
+            "suffix": " CM",
+            "label": "EVERY YEAR",
+            "keys": [
+              [
+                0,
+                0,
+                "start"
+              ],
+              [
+                1,
+                4,
+                "end"
+              ]
+            ]
+          },
+          "query": "moon craters",
+          "subject": "moon",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "prev"
+        }
+      ]
+    },
+    {
+      "on_screen": "Fingernail speed",
+      "visual": "moon craters",
+      "subject": "moon",
+      "text": "That's about as fast as your fingernails grow.",
+      "highlight": [
+        "fingernails grow"
+      ],
+      "say": "[chuckles] That's about as fast as your fingernails grow.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "moon craters close up",
+          "subject": "moon",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 6,
+          "shot": "card",
+          "query": "fingernails hand",
+          "subject": "hand",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "hand fingernails",
+            "subject": "hand",
+            "caption": "Same speed",
+            "y": 0.28,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Mirrors on the Moon",
+      "visual": "astronaut on moon",
+      "subject": "astronaut",
+      "text": "We know because astronauts left mirrors on the Moon.",
+      "highlight": [
+        "left mirrors"
+      ],
+      "say": "[impressed] We know because astronauts left mirrors on the Moon.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "astronaut on moon",
+          "subject": "astronaut",
+          "transition": "slide_up",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Laser timing",
+      "visual": "laser beam night",
+      "subject": "laser",
+      "text": "Scientists bounce lasers off them and time the trip back.",
+      "highlight": [
+        "bounce lasers"
+      ],
+      "say": "Scientists bounce lasers off them and time the trip back.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "laser beam night sky",
+          "subject": "laser",
+          "transition": "cut",
+          "camera": "tilt_up"
+        },
+        {
+          "at_word": 5,
+          "shot": "clip",
+          "query": "observatory dome night",
+          "subject": "observatory",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Much closer",
+      "visual": "moon and earth",
+      "subject": "moon",
+      "text": "Long ago, the Moon was much closer.",
+      "highlight": [
+        "much closer"
+      ],
+      "say": "[whispers] Long ago, the Moon was much closer.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "moon earth space",
+          "subject": "moon",
+          "transition": "fade",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Shorter days",
+      "visual": "sunrise timelapse",
+      "subject": "sun",
+      "text": "And our days were shorter.",
+      "highlight": [
+        "days were shorter"
+      ],
+      "say": "And our days were shorter.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sunrise time lapse",
+          "subject": "sun",
+          "transition": "cut",
+          "camera": "pan_right"
+        }
+      ]
+    },
+    {
+      "on_screen": "23.5 hour days",
+      "visual": "dinosaur skeleton",
+      "subject": "dinosaur",
+      "text": "When dinosaurs were alive, a day lasted about twenty three and a half hours.",
+      "highlight": [
+        "twenty three",
+        "half hours"
+      ],
+      "say": "[amazed] When dinosaurs were alive, a day lasted about twenty three and a half hours.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "dinosaur skeleton museum",
+          "subject": "dinosaur",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        },
+        {
+          "at_word": 8,
+          "shot": "text",
+          "query": "dinosaur fossil",
+          "subject": "dinosaur",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "23.5 HOUR DAYS"
+        }
+      ]
+    },
+    {
+      "on_screen": "Days getting longer",
+      "visual": "sunset",
+      "subject": "sun",
+      "text": "And the Moon is still making our days longer.",
+      "highlight": [
+        "days longer"
+      ],
+      "say": "And the Moon is still making our days longer.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sunset over ocean",
+          "subject": "sun",
+          "transition": "cut",
+          "camera": "pull_out"
+        },
+        {
+          "at_word": 6,
+          "shot": "card",
+          "query": "old clock",
+          "subject": "clock",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "print",
+            "query": "antique clock face",
+            "subject": "clock",
+            "y": 0.3,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Look up tonight",
+      "visual": "person looking at moon",
+      "subject": "person",
+      "text": "So look up tonight, because...",
+      "highlight": [
+        "look up tonight"
+      ],
+      "say": "[softly] So look up tonight, because...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "person looking at moon",
+          "subject": "person",
+          "transition": "cut",
+          "camera": "tilt_up"
+        }
+      ]
+    }
+  ]
+}

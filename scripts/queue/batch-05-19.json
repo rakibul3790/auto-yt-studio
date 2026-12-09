@@ -1,0 +1,309 @@
+{
+  "title": "This Little Bird Flies to the Moon and Back Three Times",
+  "format": "short",
+  "style": "pro",
+  "description": "In its lifetime, an Arctic tern can fly about the distance to the Moon and back three times. Every year it travels from the Arctic to Antarctica and back, about 70,000 km.",
+  "tags": [
+    "arctic tern",
+    "bird migration",
+    "birds",
+    "animal facts",
+    "nature facts",
+    "migration",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "birds",
+    "facts"
+  ],
+  "thumbnail_text": "Moon x3",
+  "music_mood": "epic",
+  "scenes": [
+    {
+      "on_screen": "Moon and back x3",
+      "visual": "arctic tern",
+      "subject": "tern",
+      "text": "In its lifetime, this little bird flies to the Moon and back three times.",
+      "highlight": [
+        "back three times"
+      ],
+      "say": "[amazed] In its lifetime, this little bird flies to the Moon and back three times.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "arctic tern flying",
+          "subject": "tern",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": -0.38,
+            "seconds": 0.7
+          }
+        },
+        {
+          "at_word": 8,
+          "shot": "card",
+          "query": "full moon",
+          "subject": "moon",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "full moon",
+            "subject": "moon",
+            "caption": "x3",
+            "y": 0.25,
+            "width": 0.56
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Arctic tern",
+      "visual": "tern bird",
+      "subject": "tern",
+      "text": "It's the Arctic tern.",
+      "highlight": [
+        "arctic tern"
+      ],
+      "say": "It's the Arctic tern.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "tern bird sea",
+          "subject": "tern",
+          "transition": "cut",
+          "camera": "push_in",
+          "tag": {
+            "title": "Arctic tern",
+            "sub": "Breeds in the Arctic, winters near Antarctica"
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Pole to pole",
+      "visual": "seabird ocean",
+      "subject": "bird",
+      "text": "Every year, it flies from the Arctic to Antarctica and back.",
+      "highlight": [
+        "arctic to antarctica"
+      ],
+      "say": "[curious] Every year, it flies from the Arctic to Antarctica and back.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "seabird flying ocean",
+          "subject": "bird",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 7,
+          "shot": "clip",
+          "query": "antarctica icebergs",
+          "subject": "iceberg",
+          "transition": "whip_left",
+          "camera": "pan_right"
+        }
+      ]
+    },
+    {
+      "on_screen": "70,000 km a year",
+      "visual": "tern flying",
+      "subject": "tern",
+      "text": "That's about seventy thousand kilometers a year.",
+      "highlight": [
+        "seventy thousand"
+      ],
+      "say": "That's about seventy thousand kilometers a year.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 70000,
+            "suffix": " KM",
+            "label": "EVERY YEAR",
+            "keys": [
+              [
+                1,
+                0,
+                "start"
+              ],
+              [
+                3,
+                70000,
+                "end"
+              ]
+            ]
+          },
+          "query": "tern in flight",
+          "subject": "tern",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Weighs like soap",
+      "visual": "tern standing",
+      "subject": "tern",
+      "text": "And it weighs about as much as a bar of soap.",
+      "highlight": [
+        "bar of soap"
+      ],
+      "say": "[chuckles] And it weighs about as much as a bar of soap.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "tern standing rock",
+          "subject": "tern",
+          "transition": "cut",
+          "camera": "push_in"
+        },
+        {
+          "at_word": 7,
+          "shot": "card",
+          "query": "bar of soap",
+          "subject": "soap",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "bar of soap",
+            "subject": "soap",
+            "y": 0.3,
+            "width": 0.54
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "30+ years",
+      "visual": "tern colony",
+      "subject": "tern",
+      "text": "Some live more than thirty years.",
+      "highlight": [
+        "thirty years"
+      ],
+      "say": "Some live more than thirty years.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "tern colony",
+          "subject": "tern",
+          "transition": "slide_up",
+          "camera": "pan_right"
+        }
+      ]
+    },
+    {
+      "on_screen": "The amazing part",
+      "visual": "arctic sea",
+      "subject": "sea",
+      "text": "But here's the most amazing part.",
+      "highlight": [
+        "most amazing part"
+      ],
+      "say": "[whispers] But here's the most amazing part.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "arctic sea ice",
+          "subject": "sea",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Chasing summer",
+      "visual": "midnight sun",
+      "subject": "sun",
+      "text": "By chasing summer at both ends of the world...",
+      "highlight": [
+        "chasing summer"
+      ],
+      "say": "By chasing summer at both ends of the world...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "midnight sun arctic",
+          "subject": "sun",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    },
+    {
+      "on_screen": "Most daylight on Earth",
+      "visual": "sunlight ocean",
+      "subject": "sun",
+      "text": "it sees more daylight than any other animal on Earth.",
+      "highlight": [
+        "more daylight"
+      ],
+      "say": "[impressed] it sees more daylight than any other animal on Earth.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sunlight over ocean",
+          "subject": "sun",
+          "transition": "flash",
+          "camera": "push_in",
+          "sfx": [
+            "impact"
+          ]
+        },
+        {
+          "at_word": 4,
+          "shot": "text",
+          "query": "golden sunlight sea",
+          "subject": "sun",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "MOST DAYLIGHT"
+        }
+      ]
+    },
+    {
+      "on_screen": "Look at the Moon",
+      "visual": "moon sky",
+      "subject": "moon",
+      "text": "So the next time you look up at the Moon, remember...",
+      "highlight": [
+        "look up"
+      ],
+      "say": "[softly] So the next time you look up at the Moon, remember...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "moon over sea",
+          "subject": "moon",
+          "transition": "cut",
+          "camera": "tilt_up"
+        }
+      ]
+    }
+  ]
+}

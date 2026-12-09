@@ -1,0 +1,295 @@
+{
+  "title": "Sloths Can Hold Their Breath for 40 Minutes",
+  "format": "short",
+  "style": "pro",
+  "description": "Sloths can hold their breath for up to 40 minutes, longer than a dolphin, by slowing their heartbeat. They climb down from their tree about once a week, just to poop.",
+  "tags": [
+    "sloth facts",
+    "sloths",
+    "rainforest animals",
+    "animal facts",
+    "nature facts",
+    "funny animal facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "sloth",
+    "facts"
+  ],
+  "thumbnail_text": "40 minute breath",
+  "music_mood": "quirky",
+  "scenes": [
+    {
+      "on_screen": "Longer than a dolphin",
+      "visual": "sloth hanging tree",
+      "subject": "sloth",
+      "text": "This slow animal can hold its breath longer than a dolphin.",
+      "highlight": [
+        "longer than a dolphin"
+      ],
+      "say": "[curious] This slow animal can hold its breath longer than a dolphin.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sloth hanging tree",
+          "subject": "sloth",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": -0.38,
+            "seconds": 0.7
+          }
+        },
+        {
+          "at_word": 7,
+          "shot": "card",
+          "query": "dolphin",
+          "subject": "dolphin",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "dolphin swimming",
+            "subject": "dolphin",
+            "caption": "Dolphin",
+            "y": 0.26,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "40 minutes",
+      "visual": "sloth in water",
+      "subject": "sloth",
+      "text": "Up to forty minutes underwater.",
+      "highlight": [
+        "forty minutes"
+      ],
+      "say": "[amazed] Up to forty minutes underwater.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 40,
+            "suffix": " MIN",
+            "label": "ONE BREATH",
+            "keys": [
+              [
+                0,
+                0,
+                "start"
+              ],
+              [
+                2,
+                40,
+                "end"
+              ]
+            ],
+            "dial": true
+          },
+          "query": "sloth in water",
+          "subject": "sloth",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Good swimmers",
+      "visual": "sloth swimming",
+      "subject": "sloth",
+      "text": "Sloths are actually surprisingly good swimmers.",
+      "highlight": [
+        "good swimmers"
+      ],
+      "say": "Sloths are actually surprisingly good swimmers.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sloth swimming river",
+          "subject": "sloth",
+          "transition": "cut",
+          "camera": "pan_right",
+          "tag": {
+            "title": "Sloth",
+            "sub": "Rainforests of Central and South America"
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Slow heartbeat",
+      "visual": "sloth branch",
+      "subject": "sloth",
+      "text": "They slow their heartbeat way down to save oxygen.",
+      "highlight": [
+        "save oxygen"
+      ],
+      "say": "They slow their heartbeat way down to save oxygen.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sloth on branch",
+          "subject": "sloth",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Barely moves",
+      "visual": "sloth crawling",
+      "subject": "sloth",
+      "text": "On the ground, though, they barely move.",
+      "highlight": [
+        "barely move"
+      ],
+      "say": "[chuckles] On the ground, though, they barely move.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sloth crawling ground",
+          "subject": "sloth",
+          "transition": "slide_up",
+          "camera": "pan_left"
+        }
+      ]
+    },
+    {
+      "on_screen": "The weird part",
+      "visual": "sloth tree",
+      "subject": "sloth",
+      "text": "And here's the weird part.",
+      "highlight": [
+        "weird part"
+      ],
+      "say": "[whispers] And here's the weird part.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sloth in tree rainforest",
+          "subject": "sloth",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Once a week...",
+      "visual": "sloth climbing down",
+      "subject": "sloth",
+      "text": "They climb down from their tree about once a week...",
+      "highlight": [
+        "once a week"
+      ],
+      "say": "[mischievously] They climb down from their tree about once a week...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sloth climbing down tree",
+          "subject": "sloth",
+          "transition": "cut",
+          "camera": "tilt_down"
+        }
+      ]
+    },
+    {
+      "on_screen": "Just to poop",
+      "visual": "sloth",
+      "subject": "sloth",
+      "text": "just to poop.",
+      "highlight": [
+        "to poop"
+      ],
+      "say": "[laughs] just to poop.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "text",
+          "query": "sloth climbing tree trunk",
+          "subject": "sloth",
+          "transition": "flash",
+          "sfx": [
+            "impact"
+          ],
+          "bg": "new",
+          "text": "JUST TO POOP"
+        }
+      ]
+    },
+    {
+      "on_screen": "Most at risk",
+      "visual": "rainforest floor",
+      "subject": "forest",
+      "text": "It's when they're most at risk from predators.",
+      "highlight": [
+        "most at risk"
+      ],
+      "say": "[worried] It's when they're most at risk from predators.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "rainforest floor",
+          "subject": "forest",
+          "transition": "cut",
+          "camera": "pan_right"
+        },
+        {
+          "at_word": 7,
+          "shot": "card",
+          "query": "jaguar",
+          "subject": "jaguar",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "jaguar walking",
+            "subject": "jaguar",
+            "y": 0.3,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Feeling lazy?",
+      "visual": "sloth smiling",
+      "subject": "sloth",
+      "text": "So the next time you feel lazy, remember...",
+      "highlight": [
+        "feel lazy"
+      ],
+      "say": "So the next time you feel lazy, remember...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sloth smiling",
+          "subject": "sloth",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    }
+  ]
+}

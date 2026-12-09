@@ -1,0 +1,316 @@
+{
+  "title": "This Tiny Jellyfish Can Turn Back Into a Baby",
+  "format": "short",
+  "style": "pro",
+  "description": "The immortal jellyfish can turn back into a young polyp when it is hurt, starving or old, and start its life again. In theory it never has to die of old age.",
+  "tags": [
+    "immortal jellyfish",
+    "jellyfish",
+    "ocean facts",
+    "sea creatures",
+    "animal facts",
+    "biology",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "ocean",
+    "facts"
+  ],
+  "thumbnail_text": "It ages backwards",
+  "music_mood": "mysterious",
+  "scenes": [
+    {
+      "on_screen": "Old to baby",
+      "visual": "jellyfish glowing",
+      "subject": "jellyfish",
+      "text": "When this jellyfish gets old, it can turn back into a baby.",
+      "highlight": [
+        "back into a baby"
+      ],
+      "say": "[mischievously] When this jellyfish gets old, it can turn back into a baby.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jellyfish glowing dark",
+          "subject": "jellyfish",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": -0.38,
+            "seconds": 0.7
+          }
+        },
+        {
+          "at_word": 5,
+          "shot": "clip",
+          "query": "small jellyfish swimming",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Under 5 mm",
+      "visual": "tiny jellyfish",
+      "subject": "jellyfish",
+      "text": "It's less than five millimeters wide.",
+      "highlight": [
+        "five millimeters"
+      ],
+      "say": "It's less than five millimeters wide.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 5,
+            "suffix": " MM",
+            "label": "ACROSS",
+            "keys": [
+              [
+                1,
+                0,
+                "start"
+              ],
+              [
+                3,
+                5,
+                "end"
+              ]
+            ]
+          },
+          "query": "tiny jellyfish macro",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Shrinks to a blob",
+      "visual": "jellyfish close",
+      "subject": "jellyfish",
+      "text": "When it's hurt, starving or old, its body shrinks into a tiny blob.",
+      "highlight": [
+        "tiny blob"
+      ],
+      "say": "[worried] When it's hurt, starving or old, its body shrinks into a tiny blob.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jellyfish underwater close",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 6,
+          "shot": "clip",
+          "query": "jellyfish tentacles",
+          "subject": "jellyfish",
+          "transition": "zoom",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Then...",
+      "visual": "jellyfish dark water",
+      "subject": "jellyfish",
+      "text": "And then something impossible happens.",
+      "highlight": [
+        "something impossible"
+      ],
+      "say": "[whispers] And then something impossible happens.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jellyfish dark water",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Back to baby form",
+      "visual": "jellyfish polyp",
+      "subject": "jellyfish",
+      "text": "The blob turns back into a young polyp, the jellyfish's baby form.",
+      "highlight": [
+        "young polyp"
+      ],
+      "say": "[amazed] The blob turns back into a young polyp, the jellyfish's baby form.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jellyfish macro ocean",
+          "subject": "jellyfish",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        },
+        {
+          "at_word": 6,
+          "shot": "card",
+          "query": "jellyfish polyp",
+          "subject": "polyp",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "torn",
+            "query": "jellyfish polyp",
+            "subject": "polyp",
+            "y": 0.3,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Life starts again",
+      "visual": "jellyfish ocean",
+      "subject": "jellyfish",
+      "text": "And it starts its life all over again.",
+      "highlight": [
+        "all over again"
+      ],
+      "say": "And it starts its life all over again.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jellyfish swimming ocean",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "camera": "pan_right",
+          "sfx": [
+            "shimmer"
+          ]
+        }
+      ]
+    },
+    {
+      "on_screen": "Again and again",
+      "visual": "jellyfish group",
+      "subject": "jellyfish",
+      "text": "It can do this again and again.",
+      "highlight": [
+        "again and"
+      ],
+      "say": "It can do this again and again.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jellyfish group swimming",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "camera": "pull_out"
+        },
+        {
+          "at_word": 4,
+          "shot": "text",
+          "query": "jellyfish group blue",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "AGAIN AND AGAIN"
+        }
+      ]
+    },
+    {
+      "on_screen": "Never dies of age",
+      "visual": "jellyfish deep sea",
+      "subject": "jellyfish",
+      "text": "So in theory, it never has to die of old age.",
+      "highlight": [
+        "never has to die"
+      ],
+      "say": "[impressed] So in theory, it never has to die of old age.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jellyfish deep sea",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "camera": "drift"
+        },
+        {
+          "at_word": 4,
+          "shot": "card",
+          "query": "jellyfish blue",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "transparent jellyfish",
+            "subject": "jellyfish",
+            "caption": "Forever?",
+            "y": 0.26,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Still gets eaten",
+      "visual": "fish reef",
+      "subject": "fish",
+      "text": "It can still be eaten, though.",
+      "highlight": [
+        "still be eaten"
+      ],
+      "say": "[chuckles] It can still be eaten, though.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "fish swimming reef",
+          "subject": "fish",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Picture this",
+      "visual": "jellyfish glowing",
+      "subject": "jellyfish",
+      "text": "Now picture this...",
+      "highlight": [
+        "picture this"
+      ],
+      "say": "[softly] Now picture this...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "glowing jellyfish night",
+          "subject": "jellyfish",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    }
+  ]
+}

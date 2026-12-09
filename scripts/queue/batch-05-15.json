@@ -1,0 +1,310 @@
+{
+  "title": "This Lake Holds a Fifth of the Fresh Water in Lakes and Rivers",
+  "format": "short",
+  "style": "pro",
+  "description": "Lake Baikal in Siberia holds about a fifth of all the unfrozen fresh water on Earth's surface, more than all five Great Lakes together. It is the deepest lake on Earth and home to freshwater seals.",
+  "tags": [
+    "lake baikal",
+    "siberia",
+    "geography facts",
+    "nature facts",
+    "lakes",
+    "earth facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "nature",
+    "facts"
+  ],
+  "thumbnail_text": "1/5 of Earth's water",
+  "music_mood": "calm",
+  "scenes": [
+    {
+      "on_screen": "1/5 of fresh water",
+      "visual": "frozen lake",
+      "subject": "lake",
+      "text": "One lake holds about a fifth of all the unfrozen fresh water on Earth's surface.",
+      "highlight": [
+        "a fifth"
+      ],
+      "say": "[amazed] One lake holds about a fifth of all the unfrozen fresh water on Earth's surface.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "baikal lake ice",
+          "subject": "lake",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        },
+        {
+          "at_word": 9,
+          "shot": "clip",
+          "query": "clear lake water mountains",
+          "subject": "lake",
+          "transition": "cut",
+          "camera": "pan_left"
+        }
+      ]
+    },
+    {
+      "on_screen": "Lake Baikal",
+      "visual": "siberia lake",
+      "subject": "lake",
+      "text": "It's Lake Baikal, in Siberia.",
+      "highlight": [
+        "lake baikal"
+      ],
+      "say": "It's Lake Baikal, in Siberia.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "siberia lake mountains",
+          "subject": "lake",
+          "transition": "cut",
+          "camera": "pan_right",
+          "tag": {
+            "title": "Lake Baikal",
+            "sub": "Siberia, Russia"
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "1,600 m deep",
+      "visual": "deep water",
+      "subject": "lake",
+      "text": "It's over sixteen hundred meters deep.",
+      "highlight": [
+        "sixteen hundred meters"
+      ],
+      "say": "[curious] It's over sixteen hundred meters deep.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 1600,
+            "suffix": " M",
+            "label": "DEEP",
+            "keys": [
+              [
+                1,
+                0,
+                "start"
+              ],
+              [
+                3,
+                1600,
+                "end"
+              ]
+            ]
+          },
+          "query": "deep blue water",
+          "subject": "water",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Deepest lake",
+      "visual": "lake cliffs",
+      "subject": "lake",
+      "text": "The deepest lake in the world.",
+      "highlight": [
+        "deepest lake"
+      ],
+      "say": "The deepest lake in the world.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "lake cliffs aerial",
+          "subject": "lake",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    },
+    {
+      "on_screen": "More than 5 Great Lakes",
+      "visual": "lake waves",
+      "subject": "lake",
+      "text": "It holds more water than all five Great Lakes of North America put together.",
+      "highlight": [
+        "all five great lakes"
+      ],
+      "say": "[impressed] It holds more water than all five Great Lakes of North America put together.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "lake water waves",
+          "subject": "lake",
+          "transition": "cut",
+          "camera": "push_in"
+        },
+        {
+          "at_word": 5,
+          "shot": "card",
+          "query": "great lakes shore",
+          "subject": "lake",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "great lakes shoreline",
+            "subject": "lake",
+            "caption": "All 5",
+            "y": 0.28,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "25 million years",
+      "visual": "ancient rocks",
+      "subject": "rocks",
+      "text": "And it's around twenty five million years old.",
+      "highlight": [
+        "twenty five million"
+      ],
+      "say": "And it's around twenty five million years old.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "rocky lake shore",
+          "subject": "rocks",
+          "transition": "slide_up",
+          "camera": "pan_right"
+        },
+        {
+          "at_word": 3,
+          "shot": "text",
+          "query": "rocky shore water",
+          "subject": "rocks",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "25 MILLION YEARS"
+        }
+      ]
+    },
+    {
+      "on_screen": "Oldest lake",
+      "visual": "lake sunrise",
+      "subject": "lake",
+      "text": "The oldest lake on the planet.",
+      "highlight": [
+        "oldest lake"
+      ],
+      "say": "The oldest lake on the planet.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "lake sunrise",
+          "subject": "lake",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "The strangest part",
+      "visual": "lake ice",
+      "subject": "lake",
+      "text": "But here's the strangest part.",
+      "highlight": [
+        "strangest part"
+      ],
+      "say": "[whispers] But here's the strangest part.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cracked lake ice",
+          "subject": "ice",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Seals, far from sea",
+      "visual": "seal",
+      "subject": "seal",
+      "text": "It's home to seals, over a thousand kilometers from the sea.",
+      "highlight": [
+        "home to seals"
+      ],
+      "say": "[gasps] It's home to seals, over a thousand kilometers from the sea.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "seal resting rock",
+          "subject": "seal",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        },
+        {
+          "at_word": 4,
+          "shot": "card",
+          "query": "seal swimming",
+          "subject": "seal",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "seal swimming underwater",
+            "subject": "seal",
+            "y": 0.3,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Believe it or not",
+      "visual": "lake mountains",
+      "subject": "lake",
+      "text": "And believe it or not...",
+      "highlight": [
+        "believe it or not"
+      ],
+      "say": "[softly] And believe it or not...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "lake winter mountains",
+          "subject": "lake",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    }
+  ]
+}

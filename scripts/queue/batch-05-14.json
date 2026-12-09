@@ -1,0 +1,297 @@
+{
+  "title": "Astronauts Grow Taller in Space",
+  "format": "short",
+  "style": "pro",
+  "description": "Astronauts can grow up to about 5 cm taller in space, because nothing squeezes their spine. Back on Earth, they shrink back within days.",
+  "tags": [
+    "astronaut facts",
+    "space facts",
+    "human body facts",
+    "life in space",
+    "space station",
+    "science facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "space",
+    "facts"
+  ],
+  "thumbnail_text": "Taller in space",
+  "music_mood": "upbeat",
+  "scenes": [
+    {
+      "on_screen": "Taller in space",
+      "visual": "astronaut in space",
+      "subject": "astronaut",
+      "text": "Go to space, and you'll get taller.",
+      "highlight": [
+        "get taller"
+      ],
+      "say": "[mischievously] Go to space, and you'll get taller.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "astronaut in space",
+          "subject": "astronaut",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": -0.38,
+            "seconds": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Up to 5 cm",
+      "visual": "astronaut",
+      "subject": "astronaut",
+      "text": "Up to about five centimeters.",
+      "highlight": [
+        "five centimeters"
+      ],
+      "say": "[amazed] Up to about five centimeters.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 5,
+            "suffix": " CM",
+            "label": "TALLER",
+            "keys": [
+              [
+                0,
+                0,
+                "start"
+              ],
+              [
+                3,
+                5,
+                "end"
+              ]
+            ]
+          },
+          "query": "astronaut floating",
+          "subject": "astronaut",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "prev"
+        }
+      ]
+    },
+    {
+      "on_screen": "Gravity squeezes",
+      "visual": "person walking",
+      "subject": "person",
+      "text": "On Earth, gravity squeezes your spine all day long.",
+      "highlight": [
+        "squeezes your spine"
+      ],
+      "say": "On Earth, gravity squeezes your spine all day long.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "person walking street",
+          "subject": "person",
+          "transition": "cut",
+          "camera": "pan_right"
+        },
+        {
+          "at_word": 5,
+          "shot": "card",
+          "query": "spine model",
+          "subject": "spine",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "print",
+            "query": "human spine model",
+            "subject": "spine",
+            "y": 0.3,
+            "width": 0.56
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Discs pressed flat",
+      "visual": "back stretching",
+      "subject": "person",
+      "text": "The soft discs between your back bones get pressed flatter.",
+      "highlight": [
+        "pressed flatter"
+      ],
+      "say": "The soft discs between your back bones get pressed flatter.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "woman stretching back",
+          "subject": "person",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Nothing pushes down",
+      "visual": "astronaut floating station",
+      "subject": "astronaut",
+      "text": "In space, nothing pushes down.",
+      "highlight": [
+        "nothing pushes down"
+      ],
+      "say": "[softly] In space, nothing pushes down.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "astronaut floating station",
+          "subject": "astronaut",
+          "transition": "slide_up",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Spine stretches",
+      "visual": "space station",
+      "subject": "station",
+      "text": "So the discs relax, and the spine stretches out.",
+      "highlight": [
+        "spine stretches"
+      ],
+      "say": "So the discs relax, and the spine stretches out.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "space station interior",
+          "subject": "station",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 6,
+          "shot": "text",
+          "query": "space station window",
+          "subject": "station",
+          "transition": "cut",
+          "bg": "prev",
+          "text": "SPINE STRETCHES"
+        }
+      ]
+    },
+    {
+      "on_screen": "The catch",
+      "visual": "earth from orbit",
+      "subject": "earth",
+      "text": "But there's a catch.",
+      "highlight": [
+        "a catch"
+      ],
+      "say": "[whispers] But there's a catch.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "earth from orbit",
+          "subject": "earth",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Back pain",
+      "visual": "man back pain",
+      "subject": "man",
+      "text": "Many astronauts get back pain up there.",
+      "highlight": [
+        "back pain"
+      ],
+      "say": "[worried] Many astronauts get back pain up there.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "man holding back pain",
+          "subject": "man",
+          "transition": "flash",
+          "camera": "push_in",
+          "sfx": [
+            "impact"
+          ]
+        }
+      ]
+    },
+    {
+      "on_screen": "Shrink back",
+      "visual": "astronaut landing",
+      "subject": "astronaut",
+      "text": "And back on Earth, they shrink back within days.",
+      "highlight": [
+        "within days"
+      ],
+      "say": "And back on Earth, they shrink back within days.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "capsule landing parachute",
+          "subject": "capsule",
+          "transition": "cut",
+          "camera": "pull_out"
+        },
+        {
+          "at_word": 5,
+          "shot": "card",
+          "query": "tape measure",
+          "subject": "tape",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "tape measure height",
+            "subject": "tape",
+            "caption": "Shrunk!",
+            "y": 0.28,
+            "width": 0.56
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Want to be taller?",
+      "visual": "rocket launch",
+      "subject": "rocket",
+      "text": "So if you ever want to be taller...",
+      "highlight": [
+        "be taller"
+      ],
+      "say": "[chuckles] So if you ever want to be taller...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "rocket launch",
+          "subject": "rocket",
+          "transition": "cut",
+          "camera": "tilt_up"
+        }
+      ]
+    }
+  ]
+}

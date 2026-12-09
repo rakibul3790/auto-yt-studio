@@ -1,0 +1,277 @@
+{
+  "title": "Every Cell in Your Body Holds Two Meters of DNA",
+  "format": "short",
+  "style": "pro",
+  "description": "Almost every cell in your body holds about two meters of DNA, packed into a space smaller than a grain of sand. All of it stretched out would reach the Sun and back dozens of times.",
+  "tags": [
+    "dna",
+    "human body facts",
+    "biology",
+    "cells",
+    "genetics",
+    "science facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "science",
+    "facts"
+  ],
+  "thumbnail_text": "2 meters in 1 cell",
+  "music_mood": "epic",
+  "scenes": [
+    {
+      "on_screen": "2 m in every cell",
+      "visual": "dna helix",
+      "subject": "dna",
+      "text": "Inside almost every cell of your body is about two meters of DNA.",
+      "highlight": [
+        "two meters of dna"
+      ],
+      "say": "[amazed] Inside almost every cell of your body is about two meters of DNA.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "dna double helix",
+          "subject": "dna",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": -0.38,
+            "seconds": 0.7
+          }
+        },
+        {
+          "at_word": 7,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 2,
+            "suffix": " M",
+            "label": "IN ONE CELL",
+            "keys": [
+              [
+                8,
+                0,
+                "start"
+              ],
+              [
+                10,
+                2,
+                "end"
+              ]
+            ]
+          },
+          "query": "dna strand glowing",
+          "subject": "dna",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "prev"
+        }
+      ]
+    },
+    {
+      "on_screen": "Longer than you",
+      "visual": "person standing",
+      "subject": "person",
+      "text": "That's longer than you are tall.",
+      "highlight": [
+        "longer than you"
+      ],
+      "say": "[chuckles] That's longer than you are tall.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "person standing tall",
+          "subject": "person",
+          "transition": "cut",
+          "camera": "tilt_up"
+        }
+      ]
+    },
+    {
+      "on_screen": "Smaller than sand",
+      "visual": "cell microscope",
+      "subject": "cell",
+      "text": "Yet it fits in a space far smaller than a grain of sand.",
+      "highlight": [
+        "grain of sand"
+      ],
+      "say": "Yet it fits in a space far smaller than a grain of sand.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "cells under microscope",
+          "subject": "cell",
+          "transition": "cut",
+          "camera": "push_in"
+        },
+        {
+          "at_word": 10,
+          "shot": "card",
+          "query": "sand grain",
+          "subject": "sand",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "sand grains macro",
+            "subject": "sand",
+            "y": 0.3,
+            "width": 0.56
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "20 km in a ball",
+      "visual": "thread spool",
+      "subject": "thread",
+      "text": "It's like packing twenty kilometers of thread into a tennis ball.",
+      "highlight": [
+        "twenty kilometers"
+      ],
+      "say": "[curious] It's like packing twenty kilometers of thread into a tennis ball.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "thread spool",
+          "subject": "thread",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 9,
+          "shot": "card",
+          "query": "tennis ball",
+          "subject": "ball",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "tennis ball",
+            "subject": "ball",
+            "caption": "20 km inside",
+            "y": 0.28,
+            "width": 0.54
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Tiny spools",
+      "visual": "dna animation",
+      "subject": "dna",
+      "text": "The trick? It's wound around tiny spools of protein.",
+      "highlight": [
+        "tiny spools"
+      ],
+      "say": "The trick? It's wound around tiny spools of protein.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "dna strand animation",
+          "subject": "dna",
+          "transition": "zoom",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "It gets wild",
+      "visual": "dna rotating",
+      "subject": "dna",
+      "text": "Now here's where it gets wild.",
+      "highlight": [
+        "gets wild"
+      ],
+      "say": "[whispers] Now here's where it gets wild.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "dna helix rotating",
+          "subject": "dna",
+          "transition": "cut",
+          "camera": "pan_right"
+        }
+      ]
+    },
+    {
+      "on_screen": "All your cells",
+      "visual": "human body cells",
+      "subject": "cells",
+      "text": "Stretch out the DNA from all your cells...",
+      "highlight": [
+        "all your cells"
+      ],
+      "say": "Stretch out the DNA from all your cells...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "human cells animation",
+          "subject": "cells",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    },
+    {
+      "on_screen": "To the Sun and back",
+      "visual": "sun from space",
+      "subject": "sun",
+      "text": "and it could reach the Sun and back dozens of times.",
+      "highlight": [
+        "dozens of times"
+      ],
+      "say": "[amazed] and it could reach the Sun and back dozens of times.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sun from space",
+          "subject": "sun",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        }
+      ]
+    },
+    {
+      "on_screen": "Right now...",
+      "visual": "person breathing",
+      "subject": "person",
+      "text": "So remember, right now...",
+      "highlight": [
+        "right now"
+      ],
+      "say": "[softly] So remember, right now...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "person relaxing",
+          "subject": "person",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    }
+  ]
+}

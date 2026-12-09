@@ -1,0 +1,324 @@
+{
+  "title": "Babies Have Around 300 Bones but Adults Have Just 206",
+  "format": "short",
+  "style": "pro",
+  "description": "A newborn has around 300 bones, but an adult has just 206. The rest fuse together as we grow, from the skull plates to the base of the spine.",
+  "tags": [
+    "human body facts",
+    "bones",
+    "skeleton",
+    "baby facts",
+    "anatomy",
+    "science facts",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "humanbody",
+    "facts"
+  ],
+  "thumbnail_text": "300 bones?!",
+  "music_mood": "quirky",
+  "scenes": [
+    {
+      "on_screen": "100 more bones",
+      "visual": "newborn baby",
+      "subject": "baby",
+      "text": "You were born with nearly a hundred more bones than you have now.",
+      "highlight": [
+        "a hundred more bones"
+      ],
+      "say": "[mischievously] You were born with nearly a hundred more bones than you have now.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "newborn baby sleeping",
+          "subject": "baby",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": -0.38,
+            "seconds": 0.7
+          }
+        },
+        {
+          "at_word": 9,
+          "shot": "clip",
+          "query": "human skeleton model",
+          "subject": "skeleton",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "~300 bones",
+      "visual": "newborn baby",
+      "subject": "baby",
+      "text": "A newborn has around three hundred.",
+      "highlight": [
+        "three hundred"
+      ],
+      "say": "[amazed] A newborn has around three hundred.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 300,
+            "suffix": "",
+            "label": "NEWBORN BONES",
+            "keys": [
+              [
+                3,
+                0,
+                "start"
+              ],
+              [
+                5,
+                300,
+                "end"
+              ]
+            ]
+          },
+          "query": "newborn baby hands",
+          "subject": "baby",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Adults: 206",
+      "visual": "adult man",
+      "subject": "man",
+      "text": "An adult has just two hundred and six.",
+      "highlight": [
+        "just two hundred"
+      ],
+      "say": "An adult has just two hundred and six.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "compare",
+          "compare": {
+            "left": {
+              "label": "BABY",
+              "value": 300
+            },
+            "right": {
+              "label": "ADULT",
+              "value": 206
+            },
+            "unit": "bones"
+          },
+          "query": "adult man stretching",
+          "subject": "man",
+          "transition": "cut",
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Where do they go?",
+      "visual": "x ray",
+      "subject": "x-ray",
+      "text": "So where do the missing bones go?",
+      "highlight": [
+        "missing bones"
+      ],
+      "say": "[curious] So where do the missing bones go?",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "doctor looking at x ray",
+          "subject": "x-ray",
+          "transition": "slide_up",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "They don't vanish",
+      "visual": "baby hand",
+      "subject": "baby",
+      "text": "They don't disappear.",
+      "highlight": [
+        "don't disappear"
+      ],
+      "say": "[whispers] They don't disappear.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "baby hand holding finger",
+          "subject": "baby",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "They fuse",
+      "visual": "toddler walking",
+      "subject": "child",
+      "text": "They fuse together as you grow.",
+      "highlight": [
+        "fuse together"
+      ],
+      "say": "They fuse together as you grow.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "toddler walking",
+          "subject": "child",
+          "transition": "cut",
+          "camera": "pan_right"
+        }
+      ]
+    },
+    {
+      "on_screen": "Skull = plates",
+      "visual": "sleeping baby",
+      "subject": "baby",
+      "text": "Your skull starts as separate plates with soft gaps between them.",
+      "highlight": [
+        "separate plates"
+      ],
+      "say": "Your skull starts as separate plates with soft gaps between them.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "sleeping baby close",
+          "subject": "baby",
+          "transition": "cut",
+          "camera": "push_in"
+        },
+        {
+          "at_word": 1,
+          "shot": "card",
+          "query": "human skull model",
+          "subject": "skull",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "human skull model",
+            "subject": "skull",
+            "y": 0.3,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "5 become 1",
+      "visual": "spine model",
+      "subject": "spine",
+      "text": "Five bones at the base of your spine become one.",
+      "highlight": [
+        "become one"
+      ],
+      "say": "[impressed] Five bones at the base of your spine become one.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "compare",
+          "compare": {
+            "style": "stack",
+            "left": {
+              "label": "BABY",
+              "value": 5,
+              "from_word": 0,
+              "land_word": 1
+            },
+            "right": {
+              "label": "ADULT",
+              "value": 1,
+              "from_word": 8,
+              "land_word": 9
+            },
+            "unit": "spine bones",
+            "badge": "5 to 1"
+          },
+          "query": "human spine model",
+          "subject": "spine",
+          "transition": "cut",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Soft kneecaps",
+      "visual": "toddler crawling",
+      "subject": "baby",
+      "text": "Even your kneecaps start out as soft cartilage.",
+      "highlight": [
+        "soft cartilage"
+      ],
+      "say": "[chuckles] Even your kneecaps start out as soft cartilage.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "toddler crawling floor",
+          "subject": "baby",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 2,
+          "shot": "card",
+          "query": "child knees",
+          "subject": "knee",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "toddler knees playing",
+            "subject": "knee",
+            "caption": "Soft!",
+            "y": 0.26,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "And that means...",
+      "visual": "baby smiling",
+      "subject": "baby",
+      "text": "And that means...",
+      "highlight": [
+        "that means"
+      ],
+      "say": "And that means...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "baby smiling",
+          "subject": "baby",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    }
+  ]
+}

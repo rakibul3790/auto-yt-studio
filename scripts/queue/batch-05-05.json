@@ -1,0 +1,310 @@
+{
+  "title": "Mars Has a Volcano Two and a Half Times Taller Than Everest",
+  "format": "short",
+  "style": "pro",
+  "description": "Olympus Mons on Mars is about 22 km high, two and a half times Everest, and its base would almost cover Italy. Its slopes are so gentle the peak would hide past the horizon.",
+  "tags": [
+    "olympus mons",
+    "mars",
+    "volcano",
+    "space facts",
+    "planet facts",
+    "solar system",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "mars",
+    "facts"
+  ],
+  "thumbnail_text": "2.5x Everest",
+  "music_mood": "epic",
+  "scenes": [
+    {
+      "on_screen": "Not on Earth",
+      "visual": "planet mars",
+      "subject": "mars",
+      "text": "The tallest volcano we know of isn't on Earth.",
+      "highlight": [
+        "isn't on earth"
+      ],
+      "say": "[curious] The tallest volcano we know of isn't on Earth.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "planet mars space",
+          "subject": "mars",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Olympus Mons",
+      "visual": "mars surface",
+      "subject": "mars",
+      "text": "It's on Mars, and it's called Olympus Mons.",
+      "highlight": [
+        "olympus mons"
+      ],
+      "say": "It's on Mars, and it's called Olympus Mons.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "mars surface",
+          "subject": "mars",
+          "transition": "cut",
+          "camera": "pan_right",
+          "tag": {
+            "title": "Olympus Mons",
+            "sub": "A giant volcano on Mars"
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "22 km high",
+      "visual": "mars mountains",
+      "subject": "mars",
+      "text": "It rises about twenty two kilometers high.",
+      "highlight": [
+        "twenty two kilometers"
+      ],
+      "say": "[amazed] It rises about twenty two kilometers high.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 22,
+            "suffix": " KM",
+            "label": "HIGH",
+            "keys": [
+              [
+                2,
+                0,
+                "start"
+              ],
+              [
+                4,
+                22,
+                "end"
+              ]
+            ]
+          },
+          "query": "mars mountains",
+          "subject": "mars",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "2.5 Everests",
+      "visual": "mount everest",
+      "subject": "mountain",
+      "text": "That's about two and a half Everests stacked up.",
+      "highlight": [
+        "two and a half"
+      ],
+      "say": "That's about two and a half Everests stacked up.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "compare",
+          "compare": {
+            "left": {
+              "label": "EVEREST",
+              "value": 9
+            },
+            "right": {
+              "label": "OLYMPUS MONS",
+              "value": 22
+            },
+            "unit": "km high"
+          },
+          "query": "mount everest snow",
+          "subject": "mountain",
+          "transition": "cut",
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Size of Italy",
+      "visual": "mars landscape",
+      "subject": "mars",
+      "text": "Its base would almost cover Italy.",
+      "highlight": [
+        "cover italy"
+      ],
+      "say": "Its base would almost cover Italy.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "mars desert landscape",
+          "subject": "mars",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 4,
+          "shot": "card",
+          "query": "map of italy",
+          "subject": "map",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "print",
+            "query": "map of italy",
+            "subject": "map",
+            "y": 0.3,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "So gentle...",
+      "visual": "mars hills",
+      "subject": "mars",
+      "text": "But the slopes are so gentle...",
+      "highlight": [
+        "so gentle"
+      ],
+      "say": "[whispers] But the slopes are so gentle...",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "red rocky hills",
+          "subject": "hills",
+          "transition": "slide_up",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "Past the horizon",
+      "visual": "horizon",
+      "subject": "horizon",
+      "text": "If you stood at its edge, the peak would hide beyond the horizon.",
+      "highlight": [
+        "beyond the horizon"
+      ],
+      "say": "[amazed] If you stood at its edge, the peak would hide beyond the horizon.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "red desert horizon",
+          "subject": "desert",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        },
+        {
+          "at_word": 6,
+          "shot": "clip",
+          "query": "flat horizon sunset",
+          "subject": "horizon",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    },
+    {
+      "on_screen": "Young lava",
+      "visual": "lava flow",
+      "subject": "lava",
+      "text": "Some of its lava may be only a few million years old.",
+      "highlight": [
+        "a few million"
+      ],
+      "say": "[thoughtful] Some of its lava may be only a few million years old.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "lava flow",
+          "subject": "lava",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Young for a planet",
+      "visual": "mars planet",
+      "subject": "mars",
+      "text": "That's young, for a planet.",
+      "highlight": [
+        "young"
+      ],
+      "say": "[chuckles] That's young, for a planet.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "mars planet rotating",
+          "subject": "mars",
+          "transition": "cut",
+          "camera": "pull_out"
+        },
+        {
+          "at_word": 1,
+          "shot": "card",
+          "query": "volcano erupting",
+          "subject": "volcano",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "rounded",
+            "query": "volcano erupting",
+            "subject": "volcano",
+            "y": 0.3,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "So remember...",
+      "visual": "mount everest peak",
+      "subject": "mountain",
+      "text": "So remember...",
+      "highlight": [
+        "remember"
+      ],
+      "say": "So remember...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "mount everest peak",
+          "subject": "mountain",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    }
+  ]
+}

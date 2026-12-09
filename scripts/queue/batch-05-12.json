@@ -1,0 +1,296 @@
+{
+  "title": "George Washington's Teeth Weren't Made of Wood",
+  "format": "short",
+  "style": "pro",
+  "description": "George Washington never had wooden teeth. His dentures were made of hippo ivory, cow teeth and human teeth, held together with metal springs and screws.",
+  "tags": [
+    "george washington",
+    "history facts",
+    "history myths",
+    "american history",
+    "dentures",
+    "myth busting",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "history",
+    "facts"
+  ],
+  "thumbnail_text": "Not wood!",
+  "music_mood": "quirky",
+  "scenes": [
+    {
+      "on_screen": "No wooden teeth",
+      "visual": "george washington statue",
+      "subject": "statue",
+      "text": "George Washington never had wooden teeth.",
+      "highlight": [
+        "wooden teeth"
+      ],
+      "say": "[mischievously] George Washington never had wooden teeth.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "george washington statue",
+          "subject": "statue",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": -0.38,
+            "seconds": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "A myth",
+      "visual": "statue",
+      "subject": "statue",
+      "text": "That's a myth.",
+      "highlight": [
+        "a myth"
+      ],
+      "say": "[chuckles] That's a myth.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "text",
+          "query": "washington monument",
+          "subject": "monument",
+          "transition": "cut",
+          "bg": "new",
+          "text": "IT'S A MYTH"
+        }
+      ]
+    },
+    {
+      "on_screen": "Much stranger",
+      "visual": "false teeth",
+      "subject": "dentures",
+      "text": "His false teeth were made of something much stranger.",
+      "highlight": [
+        "much stranger"
+      ],
+      "say": "[curious] His false teeth were made of something much stranger.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "antique false teeth",
+          "subject": "dentures",
+          "transition": "cut",
+          "camera": "push_in",
+          "alt_query": [
+            "false teeth",
+            "dentures"
+          ]
+        }
+      ]
+    },
+    {
+      "on_screen": "Hippo + cow + human",
+      "visual": "hippo",
+      "subject": "hippo",
+      "text": "Hippo ivory, cow teeth, and even human teeth.",
+      "highlight": [
+        "hippo ivory"
+      ],
+      "say": "Hippo ivory, cow teeth, and even human teeth.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "hippo in water",
+          "subject": "hippo",
+          "transition": "cut",
+          "camera": "pan_right"
+        },
+        {
+          "at_word": 2,
+          "shot": "card",
+          "query": "cow",
+          "subject": "cow",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "cow in field",
+            "subject": "cow",
+            "caption": "Cow",
+            "y": 0.26,
+            "width": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Springs and screws",
+      "visual": "metal springs",
+      "subject": "springs",
+      "text": "All held together with metal springs and screws.",
+      "highlight": [
+        "metal springs"
+      ],
+      "say": "All held together with metal springs and screws.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "old metal springs",
+          "subject": "springs",
+          "transition": "slide_up",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "One tooth left",
+      "visual": "old portrait",
+      "subject": "painting",
+      "text": "By the time he became president, he had just one real tooth left.",
+      "highlight": [
+        "one real tooth"
+      ],
+      "say": "[amazed] By the time he became president, he had just one real tooth left.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "old portrait painting",
+          "subject": "painting",
+          "transition": "cut",
+          "camera": "drift"
+        },
+        {
+          "at_word": 3,
+          "shot": "number",
+          "number": {
+            "from": 32,
+            "to": 1,
+            "suffix": "",
+            "label": "REAL TEETH LEFT",
+            "keys": [
+              [
+                7,
+                32,
+                "start"
+              ],
+              [
+                11,
+                1,
+                "end"
+              ]
+            ]
+          },
+          "query": "colonial house",
+          "subject": "house",
+          "transition": "cut",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Pushed-out lips",
+      "visual": "museum portrait",
+      "subject": "painting",
+      "text": "They were so bulky they pushed out his lips in paintings.",
+      "highlight": [
+        "pushed out"
+      ],
+      "say": "They were so bulky they pushed out his lips in paintings.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "museum portrait gallery",
+          "subject": "painting",
+          "transition": "cut",
+          "camera": "pan_left"
+        }
+      ]
+    },
+    {
+      "on_screen": "Why wood?",
+      "visual": "wood grain",
+      "subject": "wood",
+      "text": "So why the wood story?",
+      "highlight": [
+        "wood story"
+      ],
+      "say": "[skeptical] So why the wood story?",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "wood grain close up",
+          "subject": "wood",
+          "transition": "cut",
+          "camera": "push_in"
+        }
+      ]
+    },
+    {
+      "on_screen": "Stains, not wood",
+      "visual": "ivory",
+      "subject": "ivory",
+      "text": "Stains and cracks in the ivory probably made it look like wood.",
+      "highlight": [
+        "look like wood"
+      ],
+      "say": "[thoughtful] Stains and cracks in the ivory probably made it look like wood.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "old ivory carving",
+          "subject": "ivory",
+          "transition": "cut",
+          "camera": "drift"
+        },
+        {
+          "at_word": 7,
+          "shot": "card",
+          "query": "wood texture",
+          "subject": "wood",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "print",
+            "query": "dark wood texture",
+            "subject": "wood",
+            "y": 0.3,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Your teacher was wrong",
+      "visual": "classroom",
+      "subject": "classroom",
+      "text": "So whatever your teacher told you...",
+      "highlight": [
+        "teacher told you"
+      ],
+      "say": "So whatever your teacher told you...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "history classroom",
+          "subject": "classroom",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    }
+  ]
+}

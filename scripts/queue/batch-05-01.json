@@ -1,0 +1,313 @@
+{
+  "title": "Jupiter Has a Storm Wider Than Earth",
+  "format": "short",
+  "style": "pro",
+  "description": "Jupiter's Great Red Spot is a storm wider than our whole planet, with winds over 400 km an hour. People have watched it for nearly 200 years, and it is slowly shrinking.",
+  "tags": [
+    "jupiter",
+    "great red spot",
+    "space facts",
+    "planet facts",
+    "solar system",
+    "astronomy",
+    "weird facts",
+    "mind blowing facts"
+  ],
+  "hashtags": [
+    "space",
+    "facts"
+  ],
+  "thumbnail_text": "Storm > Earth",
+  "music_mood": "mysterious",
+  "scenes": [
+    {
+      "on_screen": "Storm > Earth",
+      "visual": "planet jupiter",
+      "subject": "jupiter",
+      "text": "On Jupiter, there's a storm wider than our whole planet.",
+      "highlight": [
+        "our whole planet"
+      ],
+      "say": "[amazed] On Jupiter, there's a storm wider than our whole planet.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "planet jupiter space",
+          "subject": "jupiter",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ],
+          "hook": {
+            "angle": 0.38,
+            "seconds": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Great Red Spot",
+      "visual": "jupiter great red spot",
+      "subject": "jupiter",
+      "text": "It's called the Great Red Spot.",
+      "highlight": [
+        "great red spot"
+      ],
+      "say": "[curious] It's called the Great Red Spot.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jupiter great red spot",
+          "subject": "jupiter",
+          "transition": "cut",
+          "camera": "push_in",
+          "tag": {
+            "title": "Great Red Spot",
+            "sub": "A giant storm on Jupiter"
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "Room to spare",
+      "visual": "jupiter clouds",
+      "subject": "jupiter",
+      "text": "Earth could fit inside it, with room to spare.",
+      "highlight": [
+        "room to spare"
+      ],
+      "say": "Earth could fit inside it, with room to spare.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jupiter clouds swirling",
+          "subject": "jupiter",
+          "transition": "cut",
+          "camera": "pan_left"
+        },
+        {
+          "at_word": 2,
+          "shot": "card",
+          "query": "planet earth from space",
+          "subject": "earth",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "polaroid",
+            "query": "planet earth from space",
+            "subject": "earth",
+            "caption": "Earth",
+            "y": 0.25,
+            "width": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "400+ km/h",
+      "visual": "storm clouds",
+      "subject": "storm",
+      "text": "Its winds blow over four hundred kilometers an hour.",
+      "highlight": [
+        "four hundred"
+      ],
+      "say": "Its winds blow over four hundred kilometers an hour.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "number",
+          "number": {
+            "from": 0,
+            "to": 400,
+            "suffix": " KM/H",
+            "label": "STORM WINDS",
+            "keys": [
+              [
+                3,
+                0,
+                "start"
+              ],
+              [
+                5,
+                400,
+                "end"
+              ]
+            ]
+          },
+          "query": "hurricane from space",
+          "subject": "hurricane",
+          "transition": "cut",
+          "camera": "drift",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Faster than hurricanes",
+      "visual": "hurricane from space",
+      "subject": "hurricane",
+      "text": "That's faster than the strongest hurricane on Earth.",
+      "highlight": [
+        "strongest hurricane"
+      ],
+      "say": "That's faster than the strongest hurricane on Earth.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "hurricane eye satellite",
+          "subject": "hurricane",
+          "transition": "cut",
+          "camera": "pull_out"
+        }
+      ]
+    },
+    {
+      "on_screen": "200 years",
+      "visual": "telescope night",
+      "subject": "telescope",
+      "text": "And people have watched it spin for nearly two hundred years.",
+      "highlight": [
+        "two hundred years"
+      ],
+      "say": "[thoughtful] And people have watched it spin for nearly two hundred years.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "astronomer telescope night",
+          "subject": "telescope",
+          "transition": "slide_up",
+          "camera": "tilt_up"
+        },
+        {
+          "at_word": 6,
+          "shot": "card",
+          "query": "vintage telescope",
+          "subject": "telescope",
+          "transition": "cut",
+          "bg": "prev",
+          "card": {
+            "style": "print",
+            "query": "vintage brass telescope",
+            "subject": "telescope",
+            "y": 0.3,
+            "width": 0.62
+          }
+        }
+      ]
+    },
+    {
+      "on_screen": "The strange part",
+      "visual": "jupiter planet",
+      "subject": "jupiter",
+      "text": "But here's the strange part.",
+      "highlight": [
+        "strange part"
+      ],
+      "say": "[whispers] But here's the strange part.",
+      "look": "whisper",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "jupiter rotating planet",
+          "subject": "jupiter",
+          "transition": "cut",
+          "camera": "drift"
+        }
+      ]
+    },
+    {
+      "on_screen": "It's shrinking",
+      "visual": "jupiter close",
+      "subject": "jupiter",
+      "text": "It's shrinking.",
+      "highlight": [
+        "shrinking"
+      ],
+      "say": "[gasps] It's shrinking.",
+      "look": "excited",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "gas giant planet",
+          "subject": "planet",
+          "transition": "flash",
+          "camera": "punch",
+          "sfx": [
+            "impact"
+          ]
+        }
+      ]
+    },
+    {
+      "on_screen": "3 Earths to 1",
+      "visual": "planet earth",
+      "subject": "earth",
+      "text": "Back in the eighteen hundreds, three Earths fit across it. Today, just over one.",
+      "highlight": [
+        "three earths",
+        "just over one"
+      ],
+      "say": "Back in the eighteen hundreds, three Earths fit across it. Today, just over one.",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "compare",
+          "compare": {
+            "style": "stack",
+            "left": {
+              "label": "1800s",
+              "value": 3,
+              "from_word": 5,
+              "land_word": 6
+            },
+            "right": {
+              "label": "TODAY",
+              "value": 1,
+              "from_word": 10,
+              "land_word": 13
+            },
+            "unit": "Earths across"
+          },
+          "query": "earth globe space",
+          "subject": "earth",
+          "transition": "cut",
+          "sfx": [
+            "tick"
+          ],
+          "bg": "new"
+        }
+      ]
+    },
+    {
+      "on_screen": "Far above you",
+      "visual": "night sky stars",
+      "subject": "sky",
+      "text": "And right now, far above your head...",
+      "highlight": [
+        "far above"
+      ],
+      "say": "[softly] And right now, far above your head...",
+      "beats": [
+        {
+          "at_word": 0,
+          "shot": "clip",
+          "query": "night sky stars timelapse",
+          "subject": "sky",
+          "transition": "cut",
+          "camera": "tilt_up"
+        }
+      ]
+    }
+  ]
+}
