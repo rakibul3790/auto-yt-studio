@@ -174,5 +174,11 @@
       "say": "[chuckles] So don't blink, because in one blink you just missed..."
     }
   ],
-  "music_mood": "epic"
+  "music_mood": "epic",
+  "result": {
+    "uploaded_at": "2026-12-09T19:14:44Z",
+    "publish_at": "2026-12-09T22:40:00Z",
+    "short_id": "DTuOF0hbVjM",
+    "short_url": "https://youtube.com/shorts/DTuOF0hbVjM"
+  }
 }
