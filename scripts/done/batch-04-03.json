@@ -266,5 +266,11 @@
       "say": "[whispers] Now put a hand on your chest...",
       "look": "whisper"
     }
-  ]
+  ],
+  "result": {
+    "uploaded_at": "2026-12-10T19:19:20Z",
+    "publish_at": "2026-12-10T22:40:00Z",
+    "short_id": "NtX-iN02O0E",
+    "short_url": "https://youtube.com/shorts/NtX-iN02O0E"
+  }
 }
